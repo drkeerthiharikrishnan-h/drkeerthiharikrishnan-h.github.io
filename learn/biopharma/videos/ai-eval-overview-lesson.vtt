@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.637
+Before adopting a new language model or graph neural network in drug discovery, teams need to audit the benchmarks behind the claim.
+
+00:00:07.867 --> 00:00:19.749
+This course evaluates four pillars: curator-annotated BioRED counts, MoleculeNet QSAR baselines, grounded retrieval over FDA approvals, and GxP change control.
+
+00:00:19.967 --> 00:00:23.785
+Every module replaces vendor hype with testable dataset audits.
+
+00:00:24.470 --> 00:00:38.337
+Module 1 runs Python checks directly on the BioRED corpus, while Modules 2 through 4 judge outputs across MoleculeNet ESOL, Lipophilicity, openFDA, and CDISC pilot datasets.
+
+00:00:38.570 --> 00:00:49.493
+All governance checkpoints ground in FDA's 2025 AI credibility guidance and FDA-EMA 2026 Good AI Practice principles.
+
+00:00:50.170 --> 00:01:00.154
+You inspect train, development, and test corpus splits, compare tree baselines across chemical datasets, check retrieved regulatory filters, and trace schema drift.
+
+00:01:00.403 --> 00:01:10.857
+Three failure patterns recur: miscounting entity relations, judging accuracy on leaky random chemical splits, and letting generative answers bypass pinned source fields.
+
+00:01:11.540 --> 00:01:18.623
+Auditing raw counts, classical baselines, and live data drift separates durable AI systems from fragile demos.
+
+00:01:18.840 --> 00:01:24.173
+Both technical leads and commercial buyers get concrete criteria to grade AI tools.
+
+00:01:24.840 --> 00:01:34.013
+Evaluation gates span discovery NLP at Step 1, lead QSAR at Step 4, and regulated clinical and filing data at Steps 9 and 10.
+
+00:01:34.240 --> 00:01:39.424
+That end-to-end rigour keeps production pipelines reproducible as APIs update.
+
+00:01:40.110 --> 00:01:46.297
+Open Module 1 to audit BioRED directly in Python, then complete the test-set capstone.
+

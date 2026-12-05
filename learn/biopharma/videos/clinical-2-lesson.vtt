@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.021
+Study CDISCPILOT01 tested xanomeline, given through the skin, in people with mild to moderate Alzheimer's disease.
+
+00:00:08.300 --> 00:00:11.308
+A low dose and a high dose were compared with placebo.
+
+00:00:11.567 --> 00:00:18.436
+The question: does the change in ADAS-Cog (11), from baseline to Week 24, show a dose response?
+
+00:00:18.700 --> 00:00:23.500
+The answer feeds one decision: whether the evidence supports a marketing application.
+
+00:00:24.230 --> 00:00:32.059
+The data is CDISC's public pilot submission: SDTM, the data as collected, and ADaM, the analysis datasets.
+
+00:00:32.297 --> 00:00:36.990
+In the analysis file, one row is one subject, one parameter and one visit.
+
+00:00:37.230 --> 00:00:44.547
+First trap: read with pandas, a dose of zero comes back as 5.397605e-79. A filter for zero finds 0 rows.
+
+00:00:44.797 --> 00:00:50.258
+Second trap: the change column, CHG, is labelled "Baseline Value". Trust the values, not the label.
+
+00:00:50.930 --> 00:00:57.309
+Now the notebook. DM, the demographics domain, has 306 rows, including 52 screen failures.
+
+00:00:57.530 --> 00:01:05.658
+In the low-dose arm, 84 people were assigned and 81 are in the efficacy population. That 81 is the table's n.
+
+00:01:05.897 --> 00:01:13.854
+QS holds the scores as collected. Subject 01-701-1211, on low dose, has only two: baseline and Week 8.
+
+00:01:14.097 --> 00:01:21.158
+Yet the analysis file has a Week 24 value: 62, carried forward. Its DTYPE says LOCF.
+
+00:01:21.397 --> 00:01:28.159
+The notebook checks the trace: all 799 observed analysis values equal the collected value.
+
+00:01:28.397 --> 00:01:35.010
+It keeps the Week 24 efficacy set. In the low-dose arm, 32 of 81 values are carried forward.
+
+00:01:35.230 --> 00:01:44.403
+For low dose, the mean went from 24.4 at baseline to 26.4 at Week 24: a mean change of 2.0 points.
+
+00:01:44.630 --> 00:01:51.243
+The model is the one in the table's footnotes: analysis of covariance, adjusted for baseline and site group.
+
+00:01:51.463 --> 00:02:01.383
+Low dose minus placebo: a difference of -0.47 points, standard error 0.82, p 0.569.
+
+00:02:01.630 --> 00:02:08.371
+Each low-dose value matches the study report. Across the lab, 31 of 31 published values match.
+
+00:02:09.020 --> 00:02:15.292
+The answer for the low-dose arm: 81 people, whose score rose by 2.0 points on average.
+
+00:02:15.520 --> 00:02:27.787
+Adjusted for baseline and site, that is 0.47 points below placebo. With p 0.569, far above the usual 0.05, there is no clear difference.
+
+00:02:28.020 --> 00:02:34.463
+And 32 of the 81 values, about 40 percent, were carried forward, not measured at Week 24.
+
+00:02:35.120 --> 00:02:38.789
+Where does this sit? Twelve steps span target choice to patient use.
+
+00:02:39.020 --> 00:02:41.964
+This lab is step nine: confirm at scale, Phase 3.
+
+00:02:42.187 --> 00:02:44.939
+Upstream is step eight: Phase 2 dose-finding.
+
+00:02:45.187 --> 00:02:48.792
+Downstream is step ten: submission and regulatory review.
+
+00:02:49.620 --> 00:02:54.441
+Your turn. Download the notebook, run it, and rebuild the table for all three arms.
+
+00:02:54.687 --> 00:02:57.097
+Then enter your values on the module page.
+

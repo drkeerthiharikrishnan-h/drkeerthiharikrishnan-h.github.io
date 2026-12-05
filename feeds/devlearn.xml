@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>For developers · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/devlearn.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;For developers&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 05 Dec 2026 08:12:44 GMT</lastBuildDate>
+  <item>
+    <title>Quoting Lawrence Lessig</title>
+    <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+    <guid isPermaLink="false">fe202ca6d5c2</guid>
+    <pubDate>Sat, 05 Dec 2026 06:14:18 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/5/lawrence-lessig/">Simon Willison</source>
+    <description>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written…</description>
+  </item>
+  <item>
+    <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
+    <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+    <guid isPermaLink="false">e5e3fd224154</guid>
+    <pubDate>Fri, 04 Dec 2026 23:54:46 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/4/talk-python/">Simon Willison</source>
+    <description>Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and…</description>
+  </item>
+  <item>
+    <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
+    <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
+    <guid isPermaLink="false">c4ad2ef322a9</guid>
+    <pubDate>Fri, 04 Dec 2026 23:34:10 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/4/datasette-lite/">Simon Willison</source>
+    <description>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also…</description>
+  </item>
+  <item>
+    <title>Who is accountable for the acts of AI systems?</title>
+    <link>https://www.harvardmagazine.com/ai/ai-legal-responsibility</link>
+    <guid isPermaLink="false">145f49263ea4</guid>
+    <pubDate>Fri, 04 Dec 2026 19:20:57 GMT</pubDate>
+    <source url="https://www.harvardmagazine.com/ai/ai-legal-responsibility">Hacker News</source>
+    <description>Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 52 # Comments: 66</description>
+  </item>
+  <item>
+    <title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
+    <link>https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</link>
+    <guid isPermaLink="false">f9fe623a4f1d</guid>
+    <pubDate>Fri, 04 Dec 2026 13:35:38 GMT</pubDate>
+    <source url="https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/">Hacker News</source>
+    <description>Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 590 # Comments: 329</description>
+  </item>
+  <item>
+    <title>Ask HN: What non-AI products are you working on?</title>
+    <link>https://news.ycombinator.com/item?id=50760079</link>
+    <guid isPermaLink="false">49db83e253ed</guid>
+    <pubDate>Fri, 04 Dec 2026 12:52:27 GMT</pubDate>
+    <source url="https://news.ycombinator.com/item?id=50760079">Hacker News</source>
+    <description>Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 73 # Comments: 91</description>
+  </item>
+  <item>
+    <title>Intellectual Debt After Generative AI</title>
+    <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
+    <guid isPermaLink="false">31294d3d1345</guid>
+    <pubDate>Fri, 04 Dec 2026 07:24:44 GMT</pubDate>
+    <source url="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Hacker News</source>
+    <description>Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 563 # Comments: 383</description>
+  </item>
+  <item>
+    <title>I quit big tech to build with AI</title>
+    <link>https://drawsolve.com/blog/building-with-ai</link>
+    <guid isPermaLink="false">6adc200fb4c4</guid>
+    <pubDate>Fri, 04 Dec 2026 00:55:48 GMT</pubDate>
+    <source url="https://drawsolve.com/blog/building-with-ai">Hacker News</source>
+    <description>Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent…</description>
+  </item>
+  <item>
+    <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+    <link>https://huggingface.co/blog/qwen4</link>
+    <guid isPermaLink="false">dbb2285f26a4</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://huggingface.co/blog/qwen4">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
+    <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
+    <guid isPermaLink="false">8d84f8c443c1</guid>
+    <pubDate>Thu, 03 Dec 2026 23:59:21 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Simon Willison</source>
+    <description>Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the &quot;label column&quot; for a table…</description>
+  </item>
+  <item>
+    <title>Honeypots that hack the hacking agent back</title>
+    <link>https://github.com/NebuSec/ArtexPot</link>
+    <guid isPermaLink="false">7ff8bbf20ff6</guid>
+    <pubDate>Thu, 03 Dec 2026 21:20:34 GMT</pubDate>
+    <source url="https://github.com/NebuSec/ArtexPot">Hacker News</source>
+    <description>Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 149 # Comments: 47</description>
+  </item>
+  <item>
+    <title>Redmond WA Police secretly implemented AI mass surveillance</title>
+    <link>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</link>
+    <guid isPermaLink="false">4e8d4627758b</guid>
+    <pubDate>Thu, 03 Dec 2026 20:58:47 GMT</pubDate>
+    <source url="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/">Hacker News</source>
+    <description>Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 263 # Comments: 241</description>
+  </item>
+  <item>
+    <title>datasette-graphql 3.1a0</title>
+    <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
+    <guid isPermaLink="false">bae64ac7e2b3</guid>
+    <pubDate>Thu, 03 Dec 2026 19:04:57 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/3/datasette-graphql/">Simon Willison</source>
+    <description>Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token.…</description>
+  </item>
+  <item>
+    <title>Goldman Sachs is seeing the first signs of AI taking American jobs</title>
+    <link>https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html</link>
+    <guid isPermaLink="false">157dc7ef0522</guid>
+    <pubDate>Thu, 03 Dec 2026 17:59:50 GMT</pubDate>
+    <source url="https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html">Hacker News</source>
+    <description>Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 116 # Comments: 102</description>
+  </item>
+  <item>
+    <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+    <link>https://huggingface.co/blog/allenai/molmo3</link>
+    <guid isPermaLink="false">c794660dc50f</guid>
+    <pubDate>Thu, 03 Dec 2026 15:55:32 GMT</pubDate>
+    <source url="https://huggingface.co/blog/allenai/molmo3">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>A fictional, and simplified, account of an AI-enabled attack</title>
+    <link>https://ai-killchain.airwars.org</link>
+    <guid isPermaLink="false">dd8a18a033fe</guid>
+    <pubDate>Thu, 03 Dec 2026 08:18:38 GMT</pubDate>
+    <source url="https://ai-killchain.airwars.org">Hacker News</source>
+    <description>Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 546 # Comments: 456</description>
+  </item>
+  <item>
+    <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
+    <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+    <guid isPermaLink="false">89c5d2b005a4</guid>
+    <pubDate>Thu, 03 Dec 2026 05:01:31 GMT</pubDate>
+    <source url="https://huggingface.co/blog/qvac/visionpsy2-blog">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Agent harnesses need their eBPF</title>
+    <link>https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</link>
+    <guid isPermaLink="false">69a7a6e56b25</guid>
+    <pubDate>Thu, 03 Dec 2026 03:55:54 GMT</pubDate>
+    <source url="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/">Hacker News</source>
+    <description>Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 297 # Comments: 94</description>
+  </item>
+  <item>
+    <title>Iran threatens to attack AI data centers; US residents send facility addresses</title>
+    <link>https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana</link>
+    <guid isPermaLink="false">1dddb530f1cc</guid>
+    <pubDate>Thu, 03 Dec 2026 00:23:12 GMT</pubDate>
+    <source url="https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana">Hacker News</source>
+    <description>Article URL: https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana Comments URL: https://news.ycombinator.com/item?id=50738805 Points:…</description>
+  </item>
+  <item>
+    <title>Datasette Charts: Datasette Advent Day 2</title>
+    <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
+    <guid isPermaLink="false">87c7708177f9</guid>
+    <pubDate>Wed, 02 Dec 2026 23:59:03 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/2/datasette-charts/">Simon Willison</source>
+    <description>Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar…</description>
+  </item>
+  <item>
+    <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+    <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+    <guid isPermaLink="false">91372320f6d4</guid>
+    <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
+    <source url="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Hacker News</source>
+    <description>Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 998 # Comments: 235</description>
+  </item>
+  <item>
+    <title>datasette 1.0a47</title>
+    <link>https://simonwillison.net/2026/Dec/2/datasette/</link>
+    <guid isPermaLink="false">168f9c0e3c5d</guid>
+    <pubDate>Wed, 02 Dec 2026 20:09:05 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/2/datasette/">Simon Willison</source>
+    <description>Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes…</description>
+  </item>
+  <item>
+    <title>Truss: A programming language optimized for agent-written software</title>
+    <link>https://github.com/finiteloop/truss</link>
+    <guid isPermaLink="false">1620cb5b6d4f</guid>
+    <pubDate>Wed, 02 Dec 2026 18:51:35 GMT</pubDate>
+    <source url="https://github.com/finiteloop/truss">Hacker News</source>
+    <description>Article URL: https://github.com/finiteloop/truss Comments URL: https://news.ycombinator.com/item?id=50733838 Points: 130 # Comments: 104</description>
+  </item>
+  <item>
+    <title>How do you build securely when AI is writing more of the code?</title>
+    <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
+    <guid isPermaLink="false">0bc637d93d75</guid>
+    <pubDate>Wed, 02 Dec 2026 18:30:34 GMT</pubDate>
+    <source url="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/">GitHub Blog</source>
+    <description>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>AI adoption is an org design problem</title>
+    <link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</link>
+    <guid isPermaLink="false">8aac28745f51</guid>
+    <pubDate>Wed, 02 Dec 2026 18:22:32 GMT</pubDate>
+    <source url="https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem">Hacker News</source>
+    <description>Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 194 # Comments: 177</description>
+  </item>
+</channel>
+</rss>

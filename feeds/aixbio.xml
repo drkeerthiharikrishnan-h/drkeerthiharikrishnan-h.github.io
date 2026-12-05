@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI × Bio · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/aixbio.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;AI × Bio&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 05 Dec 2026 08:12:44 GMT</lastBuildDate>
+  <item>
+    <title>November sponsors-only newsletter</title>
+    <link>https://simonwillison.net/2026/Dec/4/november/</link>
+    <guid isPermaLink="false">87e4f8ddaf06</guid>
+    <pubDate>Fri, 04 Dec 2026 18:48:52 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/4/november/">Simon Willison</source>
+    <description>I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing…</description>
+  </item>
+  <item>
+    <title>Ash: a leading Physical AI model built for the edge</title>
+    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+    <guid isPermaLink="false">ebae6aa04aa0</guid>
+    <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
+    <source url="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>AI Combines Histology and Transcriptomics to Uncover Hidden Tumor Features</title>
+    <link>https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/</link>
+    <guid isPermaLink="false">cae0863799dd</guid>
+    <pubDate>Fri, 04 Dec 2026 12:18:01 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/">GEN</source>
+    <description>Dilated Spatial Context for the Tumor Microenvironment (DiSCoTME) integrates histology images with spatial transcriptomics for an approach that could help researchers investigate how local tissue environments relate to cancer behavior. The post AI Combines Histology and Transcriptomics to…</description>
+  </item>
+  <item>
+    <title>'The Top Line': What went down at London Life Sciences Week?</title>
+    <link>https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week</link>
+    <guid isPermaLink="false">994037f8ecc1</guid>
+    <pubDate>Fri, 04 Dec 2026 10:28:00 GMT</pubDate>
+    <source url="https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week">Fierce Biotech</source>
+    <description>The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry.</description>
+  </item>
+  <item>
+    <title>BMS cuts ribbon at new $530M cancer R&amp;D facility in San Diego</title>
+    <link>https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego</link>
+    <guid isPermaLink="false">82bc0f511b1e</guid>
+    <pubDate>Fri, 04 Dec 2026 09:26:00 GMT</pubDate>
+    <source url="https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego">Fierce Biotech</source>
+    <description>Bristol Myers Squibb has opened the doors to its brand-new $530 million R&amp;D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery.</description>
+  </item>
+  <item>
+    <title>FDA approves Boston Scientific’s coronary disease device</title>
+    <link>https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device</link>
+    <guid isPermaLink="false">aa9043a1b39f</guid>
+    <pubDate>Fri, 04 Dec 2026 08:12:00 GMT</pubDate>
+    <source url="https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device">Fierce Biotech</source>
+    <description>Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).</description>
+  </item>
+  <item>
+    <title>Verily Health chief executive hits the exit as CTO Scott Burke takes reins</title>
+    <link>https://www.fiercebiotech.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins</link>
+    <guid isPermaLink="false">c02ff0ce0ee7</guid>
+    <pubDate>Fri, 04 Dec 2026 02:38:00 GMT</pubDate>
+    <source url="https://www.fiercebiotech.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins">Fierce Biotech</source>
+    <description>Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.”</description>
+  </item>
+  <item>
+    <title>Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1</link>
+    <guid isPermaLink="false">6d75a965c1c7</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.03.771076v1">bioRxiv bioinformatics</source>
+    <description>Predicting transcriptional responses to genetic perturbations in new cellular contexts or for unmeasured targets is central to virtual-cell modeling. Here we analyzed harmonized single-cell Perturb-seq screens from independent studies under study-family holdout (Context-OOD), global target…</description>
+  </item>
+  <item>
+    <title>WITHDRAWN: Svirlpool: Multi-sample structural variant calling for Oxford Nanopore sequencing data using local read consensus assembly</title>
+    <link>https://www.biorxiv.org/content/10.1101/2025.11.03.686231v4</link>
+    <guid isPermaLink="false">8e4127ba80d2</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.1101/2025.11.03.686231v4">bioRxiv bioinformatics</source>
+    <description>The authors have withdrawn this manuscript to revise the benchmarking methodology, as one of the evaluated structural variant callers was applied to an unsupported sequencing platform. Therefore, the authors do not wish this work to be cited as reference for the project. If you have any…</description>
+  </item>
+  <item>
+    <title>Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1</link>
+    <guid isPermaLink="false">319e4c1049e5</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1">bioRxiv bioinformatics</source>
+    <description>All-atom co-folding models accurately predict protein-ligand structures; in particular, Boltz-2 combines structural modeling with quantitative binding affinity prediction, showing strong potential for structure-based drug discovery. However, recomputing deep Pairformer layers and multi-step…</description>
+  </item>
+  <item>
+    <title>Multi-omics integration reveals a hepatic Fgf21-glucose-lipid axis linking HMGCR inhibition to mitochondrial dysfunction and statin-related side effects</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.03.771131v1</link>
+    <guid isPermaLink="false">9a52c27254c1</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.03.771131v1">bioRxiv bioinformatics</source>
+    <description>Statins inhibit 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase (HMGCR) and have been reported to exert adverse effects on mitochondrial function, yet the underlying mechanisms remain unclear. To investigate this, we developed an analytical integrative multi-omics model based on…</description>
+  </item>
+  <item>
+    <title>MaizeSiteTrace V3.3 for transcript-level prioritization of microRNA target sites in maize</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.03.771111v1</link>
+    <guid isPermaLink="false">321dc2f38a09</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.03.771111v1">bioRxiv bioinformatics</source>
+    <description>Background. Plant microRNA target assessment draws on sequence complementarity, expression and transcript cleavage. A match at the gene level may represent different sites on the same transcript. MaizeSiteTrace V3.3 retains candidate intervals and their transcript and gene identifiers so that…</description>
+  </item>
+  <item>
+    <title>Post-transcriptional buffering in human skeletal muscle</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.03.771027v1</link>
+    <guid isPermaLink="false">478c5824a219</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.03.771027v1">bioRxiv bioinformatics</source>
+    <description>Post-transcriptional protein buffering is a process that compensates for changes in gene and/or mRNA copy number to prevent proportional changes in specific proteins. We examined the influence of post-transcriptional protein buffering on changes in the human skeletal muscle proteomic profile…</description>
+  </item>
+  <item>
+    <title>TileSig enables rapid atlas-scale heatmap visualization of multi-omics data</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.03.771100v1</link>
+    <guid isPermaLink="false">6c8578797517</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.03.771100v1">bioRxiv bioinformatics</source>
+    <description>Large omics matrices often exceed the resolution available in a heatmap. We present TileSig, an open-source Python package for producing annotated, aligned heatmaps with access from R through reticulate. TileSig combines native rendering, reusable row and column orders, and numerical aggregation…</description>
+  </item>
+  <item>
+    <title>MANGO: Mapping Multi-cell-type Multi-scale Spatial Relationships in Spatially Resolved Omics</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.03.771101v1</link>
+    <guid isPermaLink="false">95680d380087</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.03.771101v1">bioRxiv bioinformatics</source>
+    <description>Spatially resolved omics technologies enable molecular profiling while preserving the spatial organization of cells within tissues, facilitating the characterization of multicellular tissue architecture. Existing computational methods primarily evaluate pairwise spatial relationships between…</description>
+  </item>
+  <item>
+    <title>A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.11.30.770138v2</link>
+    <guid isPermaLink="false">a85a53f2e7a6</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.11.30.770138v2">bioRxiv bioinformatics</source>
+    <description>Identifying antimicrobial resistance genes (ARGs) in complex metagenomic samples is challenging. Therefore, assembly-free methods using long-read sequencing became popular. Here, we developed a Nextflow-implemented pipeline that identifies an ARG and leverages the full read to assign taxonomy.…</description>
+  </item>
+  <item>
+    <title>Confident but misplaced: a model-free ruler for post-translational modification placement by AI structure predictors</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.11.26.769521v2</link>
+    <guid isPermaLink="false">1546919027dd</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.11.26.769521v2">bioRxiv bioinformatics</source>
+    <description>AI structure predictors accept post-translationally modified (PTM) residues, but whether they place the added atoms where crystallography finds them, and whether their confidence reveals when they do not, is unknown. A ruler built from experiment alone places the added atoms of oxidised cysteine…</description>
+  </item>
+  <item>
+    <title>H2O: A Foundation Model Bridging Histopathology to Spatial Multi-Omics Profiling</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.04.21.717342v2</link>
+    <guid isPermaLink="false">76fa6a71ba5d</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.04.21.717342v2">bioRxiv bioinformatics</source>
+    <description>Spatial omics technologies have revolutionized the molecular profiling of tissues but remain constrained by high costs and limited scalability. While hematoxylin and eosin (H&amp;E) staining is ubiquitous, it lacks molecular specificity. Here, we present H2O, a generalist AI framework that bridges…</description>
+  </item>
+  <item>
+    <title>EndoMT: An R Package Resource for Endothelial-Mesenchymal Transition Gene Set Enrichment Analysis</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.09.29.755303v2</link>
+    <guid isPermaLink="false">290f4e478367</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.09.29.755303v2">bioRxiv bioinformatics</source>
+    <description>Introduction: Endothelial-mesenchymal transition (EndoMT) is a dynamic endothelial cell-state transition increasingly implicated in fibrosis, vascular dysfunction, inflammation and cancer. Despite expansion of EndoMT-focused transcriptomic research, EndoMT representation remains limited to…</description>
+  </item>
+  <item>
+    <title>ABRomicsKG: integrating multimodal antibiotic resistance data across time, space, and One Health reservoirs</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.02.770900v1</link>
+    <guid isPermaLink="false">c86e0c9352f3</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.02.770900v1">bioRxiv bioinformatics</source>
+    <description>Antimicrobial resistance is a major global health threat whose surveillance, under the One Health framework, requires integrating heterogeneous data across human, animal, and environmental reservoirs. However, the bioinformatics workflows used to analyse genomic and metagenomic sequences…</description>
+  </item>
+  <item>
+    <title>ProtFunc: A Shared Sequence-Structure Backbone for Joint and Task-Specialized Protein Function Prediction</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.02.770713v1</link>
+    <guid isPermaLink="false">3d50bdb7e993</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.02.770713v1">bioRxiv bioinformatics</source>
+    <description>Protein function arises at several scales: catalytic residues drive enzymatic reactions, binding pockets determine which ligands a protein recognizes, and together they define its overall activity. Computational methods, however, largely treat these levels as separate problems, with dedicated…</description>
+  </item>
+  <item>
+    <title>Cell-type label errors inflate neighborhood effects and can reverse niche claims in spatial transcriptomics</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.11.23.768633v2</link>
+    <guid isPermaLink="false">7992e106e617</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.11.23.768633v2">bioRxiv bioinformatics</source>
+    <description>Niche analyses ask how a cell's neighbors shape its expression beyond its type. The type comes from a label, and labels are imperfect. Here we show that label errors inflate neighborhood effects and can reverse niche claims. A mislabeled cell still expresses its true type, and because cells of a…</description>
+  </item>
+  <item>
+    <title>Reading driver-mutation expression programs learned from bulk tumors in single cells</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.07.24.740598v4</link>
+    <guid isPermaLink="false">278764020c86</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.07.24.740598v4">bioRxiv bioinformatics</source>
+    <description>Background: Single-cell RNA sequencing describes tumor cell states in detail but rarely reports the somatic mutations behind them. Bulk cohorts pair expression with genotype. We asked whether a mutation-associated expression program learned in bulk can be carried, unchanged, into single cells,…</description>
+  </item>
+  <item>
+    <title>Graph-Level Embedding of Tumor-Specific Networks Groups Mutationally Diverse Tumors</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.02.770757v1</link>
+    <guid isPermaLink="false">0a7d39282da3</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.02.770757v1">bioRxiv systems biology</source>
+    <description>Tumors with heterogeneous mutation profiles can perturb similar pathways, presenting a challenge for patient stratification. Existing network-based approaches typically represent tumors as feature vectors over a shared reference network, while direct comparisons of tumor-specific networks are…</description>
+  </item>
+  <item>
+    <title>p53 stress memory reshapes JAK/STAT1 antiviral signalling and apoptotic routing: model-based predictions</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.07.09.737453v2</link>
+    <guid isPermaLink="false">0cc52302abfc</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.07.09.737453v2">bioRxiv systems biology</source>
+    <description>Viral infection can coactivate interferon (IFN)--JAK/STAT1 signalling and the p53--Mdm2 stress-response pathway, two modules that jointly shape antiviral defence and cell-fate decisions. Here, we focus on viral infection contexts capable of inducing genotoxic stress associated with DNA…</description>
+  </item>
+</channel>
+</rss>
