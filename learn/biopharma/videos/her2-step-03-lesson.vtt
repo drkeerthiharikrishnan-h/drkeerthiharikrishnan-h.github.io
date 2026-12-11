@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.360
+Step three narrows hits down to an optimised clinical candidate, and here every modality follows a completely different rulebook.
+
+00:00:07.600 --> 00:00:15.579
+Oral small molecules must dissolve in the gut and cross cell membranes, whereas antibodies and ADCs are infused straight into blood.
+
+00:00:15.800 --> 00:00:23.928
+We compare PubChem descriptors for lapatinib, next-generation tucatinib, and T-DXd's cytotoxin scaffold exatecan.
+
+00:00:24.600 --> 00:00:31.320
+We fetch molecular weight, calculated XLogP, polar surface area, and hydrogen bond counts from PubChem.
+
+00:00:31.567 --> 00:00:41.465
+Lapatinib is a first-generation dual EGFR and HER2 inhibitor; tucatinib was engineered later for cleaner selectivity and brain penetration.
+
+00:00:41.700 --> 00:00:46.905
+Exatecan acts as a DNA topoisomerase one payload carried inside an antibody.
+
+00:00:47.570 --> 00:00:53.245
+In Python, the notebook scores each small molecule against Lipinski's Rule of Five thresholds.
+
+00:00:53.470 --> 00:01:02.409
+Lapatinib breaks two limits, including lipophilicity above five, whereas tucatinib lowers XLogP to four point zero and passes cleanly.
+
+00:01:03.070 --> 00:01:10.942
+Chemical rules are guides, not rigid bans. Lapatinib still reached approval, while tucatinib improved drug-like margins.
+
+00:01:11.170 --> 00:01:18.935
+Meanwhile, antibodies skip logP altogether and CAR-T optimises receptor signalling inside living T cells.
+
+00:01:19.600 --> 00:01:21.733
+Step 3 selects the candidate lead.
+
+00:01:21.967 --> 00:01:27.492
+Next in Step 4, translational teams identify which patients carry the target alteration.
+
+00:01:28.170 --> 00:01:33.013
+Run the notebook to inspect all five descriptors across all three chemical files.
+
+00:01:33.237 --> 00:01:38.229
+Report the exact molecular weights of lapatinib and tucatinib on Module 3.
+

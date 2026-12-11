@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>For developers · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/devlearn.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;For developers&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Fri, 11 Dec 2026 15:33:02 GMT</lastBuildDate>
+  <item>
+    <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+    <link>https://www.anthropic.com/news/risk-report-updates</link>
+    <guid isPermaLink="false">27d1cb96a513</guid>
+    <pubDate>Fri, 11 Dec 2026 09:13:04 GMT</pubDate>
+    <source url="https://www.anthropic.com/news/risk-report-updates">Hacker News</source>
+    <description>Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 107 # Comments: 88</description>
+  </item>
+  <item>
+    <title>Unpatched critical vulnerabilities in orjson</title>
+    <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
+    <guid isPermaLink="false">3c804cd2dca5</guid>
+    <pubDate>Fri, 11 Dec 2026 08:30:19 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/">Simon Willison</source>
+    <description>Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library)…</description>
+  </item>
+  <item>
+    <title>How to Make Real Pixel Art Games with AI</title>
+    <link>https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</link>
+    <guid isPermaLink="false">abb26cd63179</guid>
+    <pubDate>Fri, 11 Dec 2026 06:19:26 GMT</pubDate>
+    <source url="https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai">Hacker News</source>
+    <description>Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 223 # Comments: 126</description>
+  </item>
+  <item>
+    <title>Is your son an open source AI hacker?</title>
+    <link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
+    <guid isPermaLink="false">f41254cd83eb</guid>
+    <pubDate>Fri, 11 Dec 2026 05:00:21 GMT</pubDate>
+    <source url="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html">Hacker News</source>
+    <description>https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 799 # Comments: 141</description>
+  </item>
+  <item>
+    <title>Artex: AI autonomous penetration testing system</title>
+    <link>https://github.com/BaaRai/ARTEX</link>
+    <guid isPermaLink="false">0992195880a1</guid>
+    <pubDate>Fri, 11 Dec 2026 00:31:36 GMT</pubDate>
+    <source url="https://github.com/BaaRai/ARTEX">Hacker News</source>
+    <description>Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 181 # Comments: 68</description>
+  </item>
+  <item>
+    <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
+    <link>https://huggingface.co/blog/training-swarms-part-2</link>
+    <guid isPermaLink="false">51f2b3cffcab</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://huggingface.co/blog/training-swarms-part-2">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
+    <link>https://huggingface.co/blog/hf-s3ream</link>
+    <guid isPermaLink="false">347d71f1c41d</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://huggingface.co/blog/hf-s3ream">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</title>
+    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</link>
+    <guid isPermaLink="false">5d9bec64fa72</guid>
+    <pubDate>Thu, 10 Dec 2026 23:29:13 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">Simon Willison</source>
+    <description>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use…</description>
+  </item>
+  <item>
+    <title>sqlite-utils 4.3</title>
+    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils/</link>
+    <guid isPermaLink="false">7979774ee6fd</guid>
+    <pubDate>Thu, 10 Dec 2026 23:17:18 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/10/sqlite-utils/">Simon Willison</source>
+    <description>Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \…</description>
+  </item>
+  <item>
+    <title>Update on the May 2026 GitHub security incident</title>
+    <link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link>
+    <guid isPermaLink="false">8c1be17c4ba0</guid>
+    <pubDate>Thu, 10 Dec 2026 22:01:44 GMT</pubDate>
+    <source url="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/">GitHub Blog</source>
+    <description>We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>The Open Data Behind Nemotron Models</title>
+    <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+    <guid isPermaLink="false">d144f5d457de</guid>
+    <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
+    <source url="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Two House bills target open-weight AI with KYC checks and weight-release bans</title>
+    <link>https://twitter.com/superalesha/status/2130956967006908910</link>
+    <guid isPermaLink="false">19f07b3c74b5</guid>
+    <pubDate>Thu, 10 Dec 2026 18:59:11 GMT</pubDate>
+    <source url="https://twitter.com/superalesha/status/2130956967006908910">Hacker News</source>
+    <description>Article URL: https://twitter.com/superalesha/status/2130956967006908910 Comments URL: https://news.ycombinator.com/item?id=50842509 Points: 210 # Comments: 191</description>
+  </item>
+  <item>
+    <title>Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us</title>
+    <link>https://www.youtube.com/watch?v=claxN4oxDuY</link>
+    <guid isPermaLink="false">774f7412d1a3</guid>
+    <pubDate>Thu, 10 Dec 2026 18:03:56 GMT</pubDate>
+    <source url="https://www.youtube.com/watch?v=claxN4oxDuY">Hacker News</source>
+    <description>Article URL: https://www.youtube.com/watch?v=claxN4oxDuY Comments URL: https://news.ycombinator.com/item?id=50841671 Points: 124 # Comments: 87</description>
+  </item>
+  <item>
+    <title>What 490k people told Anthropic they want from AI</title>
+    <link>https://institute.anthropic.com/your-thoughts-on-ai/</link>
+    <guid isPermaLink="false">dbc27f8f3e6d</guid>
+    <pubDate>Thu, 10 Dec 2026 17:04:23 GMT</pubDate>
+    <source url="https://institute.anthropic.com/your-thoughts-on-ai/">Hacker News</source>
+    <description>Article URL: https://institute.anthropic.com/your-thoughts-on-ai/ Comments URL: https://news.ycombinator.com/item?id=50840859 Points: 93 # Comments: 145</description>
+  </item>
+  <item>
+    <title>Show HN: Cekura – Benchmarking emotional intelligence in voice AI</title>
+    <link>https://news.ycombinator.com/item?id=50840628</link>
+    <guid isPermaLink="false">49db83e253ed</guid>
+    <pubDate>Thu, 10 Dec 2026 16:47:56 GMT</pubDate>
+    <source url="https://news.ycombinator.com/item?id=50840628">Hacker News</source>
+    <description>Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks -…</description>
+  </item>
+  <item>
+    <title>Training the next Olmo with Google Cloud TPUs</title>
+    <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+    <guid isPermaLink="false">cf110853a2fa</guid>
+    <pubDate>Thu, 10 Dec 2026 15:05:52 GMT</pubDate>
+    <source url="https://huggingface.co/blog/allenai/google-cloud-neurips">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement</title>
+    <link>https://whyileftgoogle.ai/</link>
+    <guid isPermaLink="false">12b58dceb84d</guid>
+    <pubDate>Thu, 10 Dec 2026 14:57:43 GMT</pubDate>
+    <source url="https://whyileftgoogle.ai/">Hacker News</source>
+    <description>Article URL: https://whyileftgoogle.ai/ Comments URL: https://news.ycombinator.com/item?id=50839045 Points: 91 # Comments: 152</description>
+  </item>
+  <item>
+    <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+    <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
+    <guid isPermaLink="false">2a964702e794</guid>
+    <pubDate>Thu, 10 Dec 2026 09:18:08 GMT</pubDate>
+    <source url="https://huggingface.co/blog/qvac/transcribepsy2">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Quoting Claude Model 4</title>
+    <link>https://simonwillison.net/2026/Dec/10/claude-model-4/</link>
+    <guid isPermaLink="false">8b6eeb66d84b</guid>
+    <pubDate>Thu, 10 Dec 2026 07:35:15 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/10/claude-model-4/">Simon Willison</source>
+    <description>If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest…</description>
+  </item>
+  <item>
+    <title>A bill to provide for federal oversight of frontier AI [pdf]</title>
+    <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
+    <guid isPermaLink="false">1eeca6e0621d</guid>
+    <pubDate>Thu, 10 Dec 2026 04:24:35 GMT</pubDate>
+    <source url="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf">Hacker News</source>
+    <description>Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 441 # Comments: 343</description>
+  </item>
+  <item>
+    <title>PSF Fundraiser campaign for 2026</title>
+    <link>https://simonwillison.net/2026/Dec/10/donate/</link>
+    <guid isPermaLink="false">c20d2a8ce34c</guid>
+    <pubDate>Thu, 10 Dec 2026 01:39:20 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/10/donate/">Simon Willison</source>
+    <description>PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make…</description>
+  </item>
+  <item>
+    <title>GitHub availability report: November 2026</title>
+    <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+    <guid isPermaLink="false">474adca662cd</guid>
+    <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+    <source url="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/">GitHub Blog</source>
+    <description>In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>Phonon TTS now speaks 15 languages</title>
+    <link>https://huggingface.co/blog/phonon-15-languages</link>
+    <guid isPermaLink="false">349bca1a08cc</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://huggingface.co/blog/phonon-15-languages">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Accelerating Color’s beta development with open models</title>
+    <link>https://huggingface.co/blog/color-speech</link>
+    <guid isPermaLink="false">f213d469e569</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://huggingface.co/blog/color-speech">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
+    <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
+    <guid isPermaLink="false">3b535143f8aa</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://huggingface.co/blog/evaleval-eu-ai-office">Hugging Face blog</source>
+  </item>
+</channel>
+</rss>

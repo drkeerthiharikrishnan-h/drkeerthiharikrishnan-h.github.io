@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Challenges · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/hackathons.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;Challenges&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Fri, 11 Dec 2026 15:33:02 GMT</lastBuildDate>
+  <item>
+    <title>PhysTech 2027: Physical Activity and Technology Hack Day</title>
+    <link>https://phystech2027.devpost.com/</link>
+    <guid isPermaLink="false">9385bb2d4fc6</guid>
+    <pubDate>Fri, 11 Dec 2026 15:33:36 GMT</pubDate>
+    <source url="https://phystech2027.devpost.com/">Devpost hackathons</source>
+    <description>Binnovative. Nov 04, 2026 - Jun 26, 2027. Themes: Beginner Friendly, Health, Open Ended. Prizes: $ 0 Dates: Nov 04, 2026 - Jun 26, 2027</description>
+  </item>
+  <item>
+    <title>AI in Finance: Investing &amp; Financial Decisions</title>
+    <link>https://ai-in-finance-investing.devpost.com/</link>
+    <guid isPermaLink="false">f750842a7d57</guid>
+    <pubDate>Fri, 11 Dec 2026 15:33:36 GMT</pubDate>
+    <source url="https://ai-in-finance-investing.devpost.com/">Devpost hackathons</source>
+    <description>Open Health AI Collective. Dec 10, 2026 - Jan 10, 2027. Themes: Beginner Friendly, Fintech, Machine Learning/AI. Prizes: $ 0 Dates: Dec 10, 2026 - Jan 10, 2027</description>
+  </item>
+  <item>
+    <title>NeuroQuest - Exploring the Science of the Mind</title>
+    <link>https://neuro-quest.devpost.com/</link>
+    <guid isPermaLink="false">57391b43c47a</guid>
+    <pubDate>Fri, 11 Dec 2026 15:33:36 GMT</pubDate>
+    <source url="https://neuro-quest.devpost.com/">Devpost hackathons</source>
+    <description>GlobalInnovationLeague. Dec 05 - 26, 2026. Themes: Databases, Design. Prizes: $ 0 Dates: Dec 05 - 26, 2026</description>
+  </item>
+  <item>
+    <title>GenomeX: Decoding the Blueprint of Life</title>
+    <link>https://genomex.devpost.com/</link>
+    <guid isPermaLink="false">f1d00c72425a</guid>
+    <pubDate>Fri, 11 Dec 2026 15:33:36 GMT</pubDate>
+    <source url="https://genomex.devpost.com/">Devpost hackathons</source>
+    <description>GlobalInnovationLeague. Dec 05 - 26, 2026. Themes: AR/VR, Beginner Friendly, Education. Prizes: $ 0 Dates: Dec 05 - 26, 2026</description>
+  </item>
+  <item>
+    <title>Hack4Service: AcessHack</title>
+    <link>https://hack4service-neurohack.devpost.com/</link>
+    <guid isPermaLink="false">7210be8dcf9d</guid>
+    <pubDate>Fri, 11 Dec 2026 15:33:36 GMT</pubDate>
+    <source url="https://hack4service-neurohack.devpost.com/">Devpost hackathons</source>
+    <description>Hack4Service. Dec 07 - 18, 2026. Themes: Design, Education, Health. Prizes: $ 35 Dates: Dec 07 - 18, 2026</description>
+  </item>
+</channel>
+</rss>

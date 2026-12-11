@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.096
+This is remdesivir, the drug tested in the ACTT-1 trial.
+
+00:00:04.367 --> 00:00:11.108
+The trial is registered on ClinicalTrials.gov. Its final report is in the New England Journal of Medicine.
+
+00:00:11.367 --> 00:00:17.255
+The question: does the registry record carry the same primary outcome and the same counts as the paper?
+
+00:00:17.533 --> 00:00:22.333
+The answer feeds one decision: whether the evidence supports a marketing application.
+
+00:00:23.070 --> 00:00:29.854
+The data is one JSON record from the ClinicalTrials.gov API: summary tables, no patient data.
+
+00:00:30.103 --> 00:00:36.674
+A protocol section says what was planned, in 12 modules. A results section says what was found, in 5.
+
+00:00:36.903 --> 00:00:45.031
+The registry processed these data on 30 November 2026. The record was last updated in 2022.
+
+00:00:45.270 --> 00:00:52.865
+The first thing a careful reader notices: the registry lists Placebo first. The paper's Table 2 lists Remdesivir first.
+
+00:00:53.103 --> 00:00:56.111
+And the same arm gets a new id in every module.
+
+00:00:56.770 --> 00:01:02.530
+Now the notebook, for the Placebo arm. A helper finds each group by its title, not its position.
+
+00:01:02.770 --> 00:01:09.341
+Four of the 43 outcome measures are marked primary, so the notebook filters on the type and the exact title.
+
+00:01:09.570 --> 00:01:17.165
+The median time to recovery is stored as text. For Placebo: 15 days, 95% interval 13 to 18.
+
+00:01:17.403 --> 00:01:25.702
+The comparison sits in its own analysis. The registry calls it Cox Proportional Hazard; the paper, the rate ratio for recovery.
+
+00:01:25.937 --> 00:01:32.763
+Next, the denominators. Deaths are counted over everyone randomised: 77 of 521.
+
+00:01:33.003 --> 00:01:39.617
+Serious adverse events are counted over the people treated: 163 of 516.
+
+00:01:39.837 --> 00:01:48.285
+One quantity is posted twice. The outcome measure says 32%. The counts give 31.6%. Trust the counts.
+
+00:01:48.503 --> 00:01:55.117
+Then the check against the paper: all 10 Placebo values match, and 25 of 25 across the lab.
+
+00:01:55.760 --> 00:01:57.957
+So, the answer for the Placebo arm.
+
+00:01:58.193 --> 00:02:04.721
+Registry and paper agree: 521 randomised, and a median of 15 days to recovery.
+
+00:02:04.960 --> 00:02:13.152
+77 deaths by day 29. 163 people with a serious adverse event, out of 516 treated.
+
+00:02:13.393 --> 00:02:17.297
+They match only with the right group, the right measure and the right denominator.
+
+00:02:17.527 --> 00:02:23.052
+And the record is not the whole paper: no count of recoveries, no results by baseline score.
+
+00:02:23.730 --> 00:02:27.399
+Where does this sit? Twelve steps span target choice to patient use.
+
+00:02:27.630 --> 00:02:30.574
+This lab is step nine: confirm at scale, Phase 3.
+
+00:02:30.797 --> 00:02:34.509
+Upstream is step eight: does it work, and at which dose. Phase 2.
+
+00:02:34.730 --> 00:02:38.335
+Downstream is step ten: submission and regulatory review.
+
+00:02:38.563 --> 00:02:44.259
+The check shows whether the public record carries the same evidence that a marketing application rests on.
+
+00:02:44.930 --> 00:02:48.471
+Your turn. Run the notebook. It downloads the record itself.
+
+00:02:48.697 --> 00:02:54.073
+Then read the Remdesivir arm and the analysis, and enter three values on the module page.
+

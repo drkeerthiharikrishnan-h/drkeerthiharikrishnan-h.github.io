@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.448
+Re-running a landmark genomics, transcriptomics, or proteomics paper on today's public portals rarely matches every printed number.
+
+00:00:08.667 --> 00:00:20.805
+This course walks through five multi-omic labs: TCGA AML, breast cancer PAM50 subtypes, airway RNA-seq, liver macrophages, and TMT proteomics spikes.
+
+00:00:21.033 --> 00:00:27.049
+You see exactly when differences reflect pipeline choices versus missing patients or portal updates.
+
+00:00:27.700 --> 00:00:40.649
+All datasets come directly from open archives: cBioPortal TCGA cohorts, bulk airway counts, the MacParland liver single-cell atlas, and a four-protein Erwinia TMT spike-in.
+
+00:00:40.867 --> 00:00:50.723
+Even the cohort case list holds surprises: only 196 of 200 sequenced AML patients appear in the MAF mutation table.
+
+00:00:51.400 --> 00:01:03.496
+You compute somatic mutation percentages across true denominators, derive CPM log2 fold changes, check single-cell MARCO markers, and measure TMT reporter attenuation.
+
+00:01:03.733 --> 00:01:18.645
+Notice three practical lessons: portal snapshots drift slightly across AML genes, simple group ratios match gene direction rather than exact paired DESeq2 numbers, and TMT reference channels must be picked per protein.
+
+00:01:19.300 --> 00:01:29.369
+By pinning denominators, checking model pairing, and accounting for TMT compression, biomarker teams turn noisy discrepancies into reproducible audits.
+
+00:01:29.600 --> 00:01:35.659
+Data scientists run these checks in code, while translational leads learn why portal snapshots evolve.
+
+00:01:36.330 --> 00:01:44.010
+This course anchors Steps 1 and 4 of the biopharma funnel: early target discovery and translational patient stratification.
+
+00:01:44.230 --> 00:01:51.078
+Those biomarker cutoffs guide clinical trial enrolment and companion diagnostic design downstream.
+
+00:01:51.730 --> 00:01:59.239
+Open Module 1 to audit TCGA AML prevalence, then tackle the three-gene reproducibility capstone.
+

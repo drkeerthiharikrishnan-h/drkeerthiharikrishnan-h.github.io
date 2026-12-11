@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.829
+Once ERBB2 is selected, structural teams check whether predicted 3D coordinates are accurate enough before running virtual screens.
+
+00:00:08.067 --> 00:00:14.701
+AlphaFold reports a single global score near seventy-four for HER2, which looks borderline at first glance.
+
+00:00:14.933 --> 00:00:20.715
+We need to see whether low confidence sits inside our binding sites, or inside a flexible tail.
+
+00:00:21.370 --> 00:00:29.199
+We pull AlphaFold's per-residue JSON alongside two experimental crystal structures from RCSB PDB.
+
+00:00:29.437 --> 00:00:40.509
+Structure 1N8Z captures trastuzumab bound to HER2's extracellular domain, while 3PP0 resolves the intracellular kinase pocket with an inhibitor.
+
+00:00:40.737 --> 00:00:47.286
+Notice that crystal entries solve only separate fragments, whereas AlphaFold covers the intact receptor.
+
+00:00:47.940 --> 00:00:53.103
+Splitting AlphaFold scores by UniProt region immediately resolves the paradox.
+
+00:00:53.340 --> 00:01:01.596
+Both binding domains score well above eighty-four pLDDT, while the disordered C-terminal tail drops to thirty-five point five.
+
+00:01:02.270 --> 00:01:11.913
+Whole-chain averages hide local quality. Ordered drug pockets support hit discovery, while high-resolution crystals lock in exact side-chain geometry.
+
+00:01:12.570 --> 00:01:16.986
+In Step 2, hit identification validates the physical 3D template.
+
+00:01:17.203 --> 00:01:23.027
+Those bound coordinates feed Step 3, where chemists and engineers optimise candidate molecules.
+
+00:01:23.700 --> 00:01:29.353
+Run the notebook to inspect exact unrounded per-residue scores and the fraction above ninety.
+
+00:01:29.600 --> 00:01:35.083
+Report the exact two-decimal mean pLDDT and very-high fraction on Module 2.
+

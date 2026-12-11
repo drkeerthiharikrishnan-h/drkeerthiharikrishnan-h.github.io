@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI × Bio · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/aixbio.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;AI × Bio&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Fri, 11 Dec 2026 15:33:02 GMT</lastBuildDate>
+  <item>
+    <title>OpenFace – a permanent archive for open-source AI models</title>
+    <link>https://openface.co/</link>
+    <guid isPermaLink="false">66d8794ac0dd</guid>
+    <pubDate>Fri, 11 Dec 2026 08:57:01 GMT</pubDate>
+    <source url="https://openface.co/">Hacker News</source>
+    <description>Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 252 # Comments: 64</description>
+  </item>
+  <item>
+    <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
+    <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
+    <guid isPermaLink="false">eccf946fc529</guid>
+    <pubDate>Fri, 11 Dec 2026 02:39:54 GMT</pubDate>
+    <source url="https://twitter.com/franzbruckhoff/status/2130839147124519241">Hacker News</source>
+    <description>Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 833 # Comments: 422</description>
+  </item>
+  <item>
+    <title>Unifying molecular and reaction representations via bond-electron pretraining with LARK</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4</link>
+    <guid isPermaLink="false">7d18a6b31660</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.09.15.751932v4">bioRxiv bioinformatics</source>
+    <description>Molecular foundation models typically learn from static structures or ground-state quantum properties that miss transition-state bond lability, whereas reaction encoders require paired equations unavailable when screening isolated drug candidates. Here we introduce LARK, a conformer-free…</description>
+  </item>
+  <item>
+    <title>DrugZip: A multimodal task-agnostic drug representation</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.09.772584v1</link>
+    <guid isPermaLink="false">a85204581e8d</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.09.772584v1">bioRxiv bioinformatics</source>
+    <description>Small molecules are usually represented by their chemical structure, which overlooks their interactions in a broader biological context. The Chemical Checker (CC) addresses this by characterizing drugs across 25 bioactivity spaces, yielding a 3,200-dimensionsal profile per drug. We introduce…</description>
+  </item>
+  <item>
+    <title>Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells</title>
+    <link>https://www.nature.com/articles/s41592-026-03388-0</link>
+    <guid isPermaLink="false">eff079ded6a3</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.nature.com/articles/s41592-026-03388-0">Nature Methods</source>
+    <description>Nature Methods, Published online: 11 December 2026; doi:10.1038/s41592-026-03388-0 This study presents a multimodal label-free volumetric imaging approach for live cell-based samples, integrating chemical, metabolic and spatiotemporal dynamics data with deep learning-based image restoration,…</description>
+  </item>
+  <item>
+    <title>Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer</title>
+    <link>https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/</link>
+    <guid isPermaLink="false">dcc89850cb3d</guid>
+    <pubDate>Thu, 10 Dec 2026 22:54:58 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/cancer/multiomic-study-supports-testing-il-1-blockade-for-lung-precancer/">GEN</source>
+    <description>Tissue profiling and an early trial using the IL-1β-neutralizing antibody, canakinumab, explore whether targeting inflammation could help intercept lung cancer before invasive disease develops. The post Multiomic Study Supports Testing IL-1 Blockade for Lung Precancer appeared first on GEN -…</description>
+  </item>
+  <item>
+    <title>Proteomics: Decoding the Unread Layer</title>
+    <link>https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/</link>
+    <guid isPermaLink="false">c379f40b257b</guid>
+    <pubDate>Thu, 10 Dec 2026 19:03:51 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/omics/proteomics-decoding-the-unread-layer/">GEN</source>
+    <description>Raman spectroscopy, nanopore, and affinity-based platforms may help redefine how researchers measure and interpret the proteome. The post Proteomics: Decoding the Unread Layer appeared first on GEN - Genetic Engineering and Biotechnology News .</description>
+  </item>
+  <item>
+    <title>Learning Electron Densities for Quantum-Informed Modeling of Biological Systems</title>
+    <link>https://arxiv.org/abs/2612.17340v1</link>
+    <guid isPermaLink="false">def8b02a6b07</guid>
+    <pubDate>Thu, 10 Dec 2026 18:59:51 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.17340v1">arXiv q-bio.QM</source>
+    <description>All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning…</description>
+  </item>
+  <item>
+    <title>Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation</title>
+    <link>https://arxiv.org/abs/2612.17275v1</link>
+    <guid isPermaLink="false">12b6f9ca47bb</guid>
+    <pubDate>Thu, 10 Dec 2026 18:42:50 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.17275v1">arXiv q-bio.QM</source>
+    <description>Chronic diseases such as multiple sclerosis (MS) unfold over years but are often described as a succession of distinct phases. State models formalise such descriptions but cannot show which states the data support and which partition a continuum. To locate discrete structure in disease…</description>
+  </item>
+  <item>
+    <title>Massively Parallel Simulation of Peptide Interactions</title>
+    <link>https://arxiv.org/abs/2612.17267v1</link>
+    <guid isPermaLink="false">ffe6a6fbd0b2</guid>
+    <pubDate>Thu, 10 Dec 2026 18:38:44 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.17267v1">arXiv q-bio.QM</source>
+    <description>Large-scale simulation datasets offer insight into the relationship between peptide sequence, conformation, and interaction. However, computational cost has largely limited existing all-atom peptide datasets to short, isolated chains. Here we introduce Replix, an implementation of replica…</description>
+  </item>
+  <item>
+    <title>Lipolysis Identified as a Key Protective Factor and Potential Target in Sepsis</title>
+    <link>https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/</link>
+    <guid isPermaLink="false">2d9da1f87590</guid>
+    <pubDate>Thu, 10 Dec 2026 18:37:01 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/drug-discovery/lipolysis-identified-as-a-key-protective-factor-and-potential-target-in-sepsis/">GEN</source>
+    <description>Lipolysis has been identified as a key protective factor in sepsis, with mouse models and electronic health record analyses showing that FDA-approved β3-adrenergic agonists—which stimulate this process—could improve patient outcomes. The post Lipolysis Identified as a Key Protective Factor and…</description>
+  </item>
+  <item>
+    <title>Epigenomics Hits the Mark</title>
+    <link>https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/</link>
+    <guid isPermaLink="false">5f8f8eae497c</guid>
+    <pubDate>Thu, 10 Dec 2026 18:08:10 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/genome-editing/epigenomics-hits-the-mark/">GEN</source>
+    <description>Next-generation epigenomics therapies are beginning to traverse through clinical trials, opening up treatment opportunities for more diseases. The post Epigenomics Hits the Mark appeared first on GEN - Genetic Engineering and Biotechnology News .</description>
+  </item>
+  <item>
+    <title>Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models</title>
+    <link>https://arxiv.org/abs/2612.17203v1</link>
+    <guid isPermaLink="false">179ed62c1c31</guid>
+    <pubDate>Thu, 10 Dec 2026 17:55:55 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.17203v1">arXiv cs.LG</source>
+    <description>Discrete diffusion models have demonstrated considerable success across generative tasks ranging from natural language to biological sequences. However, fine-tuning these models on fine-grained black-box rewards, such as binding affinity or molecular property scores, remains challenging. We…</description>
+  </item>
+  <item>
+    <title>Skin Atlas Maps Out Potential Strategies vs. Eczema, Psoriasis</title>
+    <link>https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/</link>
+    <guid isPermaLink="false">ae3e22bd8256</guid>
+    <pubDate>Thu, 10 Dec 2026 17:03:42 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/translational-medicine/skin-atlas-maps-out-potential-strategies-vs-eczema-psoriasis/">GEN</source>
+    <description>Researchers created a high-definition molecular map of human skin, revealing immune niches that are invisible under a microscope and that may harbor cells driving the reoccurrence of psoriasis and eczema, potentially pointing to therapeutic strategies. The post Skin Atlas Maps Out Potential…</description>
+  </item>
+  <item>
+    <title>BMS to Acquire Halia Therapeutics for $1.8B+, Expanding Blood Cancer Pipeline</title>
+    <link>https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/</link>
+    <guid isPermaLink="false">da5cd349eb80</guid>
+    <pubDate>Thu, 10 Dec 2026 16:34:08 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/cancer/bms-to-acquire-halia-therapeutics-for-1-8b-expanding-blood-cancer-pipeline/">GEN</source>
+    <description>Halia’s pipeline is led by lead candidate ofirnoflast (HT-6184), an oral, allosteric NEK7 inhibitor designed to inhibit NLRP3 inflammasome assembly and the resulting inflammatory signaling believed to contribute to ineffective red blood cell production in lower-risk myelodysplastic syndromes…</description>
+  </item>
+  <item>
+    <title>Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model</title>
+    <link>https://arxiv.org/abs/2612.17051v1</link>
+    <guid isPermaLink="false">dee0b099f4f3</guid>
+    <pubDate>Thu, 10 Dec 2026 16:32:12 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.17051v1">arXiv cs.LG</source>
+    <description>An over the counter medicine name may refer to several products with different active ingredients. Identifying the correct formulation therefore requires both matching product details and recognizing when the available evidence is insufficient. This study compares XGBoost, a hybrid Set…</description>
+  </item>
+  <item>
+    <title>SMSR Microscopy Pushing the Limits of What Is Seen… and Measured</title>
+    <link>https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/</link>
+    <guid isPermaLink="false">04c657bc97b0</guid>
+    <pubDate>Thu, 10 Dec 2026 16:30:36 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/translational-medicine/smsr-microscopy-pushing-the-limits-of-what-is-seen-and-measured/">GEN</source>
+    <description>Single-molecule super-resolution microscopy reached the sub-nanometer scale, enabling visuals and live-cell measurements. The post SMSR Microscopy Pushing the Limits of What Is Seen… and Measured appeared first on GEN - Genetic Engineering and Biotechnology News .</description>
+  </item>
+  <item>
+    <title>AI Drug Discovery Faces Its Reality Check</title>
+    <link>https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/</link>
+    <guid isPermaLink="false">6368ba31e204</guid>
+    <pubDate>Thu, 10 Dec 2026 16:01:46 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/artificial-intelligence/ai-drug-discovery-faces-its-reality-check/">GEN</source>
+    <description>From generative molecular design to clinical development, companies are discovering where artificial intelligence delivers—and where biology still sets the rules. The post AI Drug Discovery Faces Its Reality Check appeared first on GEN - Genetic Engineering and Biotechnology News .</description>
+  </item>
+  <item>
+    <title>Tunable RNA Boosts Gene Function in Haploinsufficiencies</title>
+    <link>https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/</link>
+    <guid isPermaLink="false">dc062ac2befa</guid>
+    <pubDate>Thu, 10 Dec 2026 15:46:41 GMT</pubDate>
+    <source url="https://www.genengnews.com/topics/genome-editing/tunable-rna-boosts-gene-function-in-haploinsufficiencies/">GEN</source>
+    <description>Tunable RNA therapeutics address haploinsufficiencies, potentially expanding gene therapy options for rare and not-so-rare diseases. The post Tunable RNA Boosts Gene Function in Haploinsufficiencies appeared first on GEN - Genetic Engineering and Biotechnology News .</description>
+  </item>
+  <item>
+    <title>Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis</title>
+    <link>https://arxiv.org/abs/2612.16685v1</link>
+    <guid isPermaLink="false">718b74d0db3b</guid>
+    <pubDate>Thu, 10 Dec 2026 12:52:26 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.16685v1">arXiv cs.LG</source>
+    <description>Green hydrogen (GH2) production through proton exchange membrane water electrolysis (PEMWE) is important for low-carbon energy systems, yet accurate hydrogen (H2) output prediction remains challenging across diverse operating conditions and cell configurations. Conventional data-driven neural…</description>
+  </item>
+  <item>
+    <title>ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift</title>
+    <link>https://arxiv.org/abs/2612.16337v1</link>
+    <guid isPermaLink="false">c86f41df6130</guid>
+    <pubDate>Thu, 10 Dec 2026 08:27:26 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.16337v1">arXiv q-bio.QM</source>
+    <description>Screening unseen treatments by cell morphology requires deciding not only which response group a sample belongs to, but also whether the prediction can be trusted and how many images are worth acquiring. We treat this as a policy that accepts a prediction, averages more replicate wells, or…</description>
+  </item>
+  <item>
+    <title>TrussOrbit: Edge-Orbit Sequence Modeling for Truss Metamaterial Inverse Design</title>
+    <link>https://arxiv.org/abs/2612.16335v1</link>
+    <guid isPermaLink="false">e242543a2da2</guid>
+    <pubDate>Thu, 10 Dec 2026 08:23:56 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.16335v1">arXiv cs.LG</source>
+    <description>Inverse design of periodic truss metamaterials maps a target mechanical response to diverse, physically valid unit-cell topologies. Existing sequence representations repeat symmetry-equivalent elements, whereas paired supervision overlooks multiple valid structures matching the same stiffness…</description>
+  </item>
+  <item>
+    <title>Structure-preserving and controllable molecular editing with reward-trained diffusion bridges</title>
+    <link>https://arxiv.org/abs/2612.16251v1</link>
+    <guid isPermaLink="false">c30572502232</guid>
+    <pubDate>Thu, 10 Dec 2026 07:12:56 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.16251v1">arXiv cs.LG</source>
+    <description>Chemists modify bioactive molecules to improve physicochemical properties or synthetic accessibility while retaining structural features required by the task. We introduce BridgeRL, an instruction-guided editor that progressively modifies source graphs through a discrete diffusion bridge. Source…</description>
+  </item>
+  <item>
+    <title>A Lightweight Decoder-Guided Coupled Attention U-Net for Curvilinear Structure Segmentation</title>
+    <link>https://arxiv.org/abs/2612.16246v1</link>
+    <guid isPermaLink="false">835d29eb98b8</guid>
+    <pubDate>Thu, 10 Dec 2026 07:07:37 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.16246v1">arXiv q-bio.QM</source>
+    <description>Curvilinear structures such as vessels, nerves and cytoskeletal filaments are challenging to segment due to their thin, elongated shapes and substantial variations in scale and appearance. This challenge is complicated by image noise and the limited availability of annotated data. Recent…</description>
+  </item>
+  <item>
+    <title>Differentiable renewal networks for learning interpretable non-Markovian dynamics</title>
+    <link>https://arxiv.org/abs/2612.16195v1</link>
+    <guid isPermaLink="false">951ca5b6bfae</guid>
+    <pubDate>Thu, 10 Dec 2026 06:15:48 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.16195v1">arXiv q-bio.QM</source>
+    <description>Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially observed, neural ODEs and state-space models can reproduce trajectories without explicitly recovering the timing laws…</description>
+  </item>
+</channel>
+</rss>

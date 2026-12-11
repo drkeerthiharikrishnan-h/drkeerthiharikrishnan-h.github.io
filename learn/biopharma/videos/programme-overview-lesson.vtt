@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.171
+No single team owns an entire medicine, so silent definition mismatches across hand-offs routinely break downstream numbers.
+
+00:00:08.400 --> 00:00:19.067
+This five-module course walks the complete twelve-stage programme arc from target choice through clinical trials, FDA approval audits, drug shortages, and real-world safety.
+
+00:00:19.300 --> 00:00:23.268
+It shows how upstream choices constrain every downstream milestone.
+
+00:00:23.930 --> 00:00:32.634
+Modules 1 to 3 and 5 reuse eleven hands-on labs to orient non-specialists across discovery, trials, and post-market data.
+
+00:00:32.863 --> 00:00:45.898
+Module 4 and the capstone run live on openFDA Drugs@FDA and Drug Shortages APIs alongside published BIO 2011 to 2020 transition benchmarks.
+
+00:00:46.560 --> 00:00:57.931
+In Module 4, querying every original 2023 FDA approval returns 136 records: 107 NDAs and 29 BLAs.
+
+00:00:58.160 --> 00:01:11.792
+Restricting NDAs to Type 1 brings that down to 67 against CDER's curated 55, because all twelve extras are 761xxx BLAs, mostly biosimilar successors.
+
+00:01:12.460 --> 00:01:24.065
+Knowing why 136, 67, and 55 all describe 2023 FDA filings prevents executives and engineers from misquoting public counts.
+
+00:01:24.293 --> 00:01:29.221
+This course is the cross-stage companion to the single-target HER2 end-to-end track.
+
+00:01:29.890 --> 00:01:37.101
+Every single node from Step 1 to Step 12 lights up here, connecting specialist datasets to enterprise programme gates.
+
+00:01:37.323 --> 00:01:42.913
+You trace exactly how data definitions propagate from discovery into post-market use.
+
+00:01:43.590 --> 00:01:49.371
+Start Module 1 for the twelve-step map, then run Module 4 and the FDA approval capstone.
+

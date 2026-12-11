@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.019
+Before any candidate enters a human trial, toxicologists determine its No Observed Adverse Effect Level in animals.
+
+00:00:07.267 --> 00:00:17.144
+Note clearly: raw commercial animal SEND datasets are proprietary, so this lab uses synthetic training rows calibrated alongside real FDA labels.
+
+00:00:17.367 --> 00:00:25.260
+We examine why animal models work differently for oral small molecules, antibodies, ADCs, and CAR-T cells.
+
+00:00:25.930 --> 00:00:33.311
+The notebook pulls live Section thirteen toxicology text from openFDA for Herceptin, Enhertu, and Tykerb.
+
+00:00:33.530 --> 00:00:39.823
+Then it builds an explicit synthetic SEND table with fixed seed to contrast dose-grade patterns safely.
+
+00:00:40.063 --> 00:00:49.066
+Notice how trastuzumab skips standard Ames mutagenicity assays, whereas Enhertu carries full genotoxicity warnings for its DXd payload.
+
+00:00:49.730 --> 00:00:55.127
+In Python, grouping adverse grade zero rows pulls the synthetic NOAEL per modality.
+
+00:00:55.363 --> 00:01:02.019
+Oral lapatinib reaches grade two liver and gut findings above twenty milligrams per kilogram daily in rats.
+
+00:01:02.700 --> 00:01:14.647
+Antibodies need a cross-reactive primate; ADCs add payload tox; and human CD19 CAR-T cells require immune-cell MABEL instead of standard rodent NOAELs.
+
+00:01:15.300 --> 00:01:20.335
+Step 5 sets human starting margins and organ monitoring before IND filing.
+
+00:01:20.567 --> 00:01:25.111
+In parallel, Step 6 proves chemistry, manufacturing, and batch controls.
+
+00:01:25.770 --> 00:01:32.789
+Run the Step 5 notebook and check both openFDA Section thirteen extracts and the synthetic SEND group table.
+
+00:01:33.037 --> 00:01:37.389
+Enter the computed synthetic antibody and ADC NOAELs on Module 5.
+
