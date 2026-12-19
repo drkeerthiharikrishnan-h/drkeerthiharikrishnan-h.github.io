@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.805
+Structure predictions, screening curves, and QSAR scores look authoritative on a slide until you check the raw files.
+
+00:00:07.033 --> 00:00:20.516
+This course runs five Python labs across PDB 1HSG, AlphaFold EGFR, PubChem AID 743085, and MoleculeNet ESOL and Lipophilicity.
+
+00:00:20.733 --> 00:00:26.301
+Every step teaches how to audit the underlying coordinates, fits, and dataset splits yourself.
+
+00:00:26.970 --> 00:00:37.829
+All five modules execute directly on open scientific repositories: RCSB PDB, AlphaFold DB, PubChem BioAssay, and MoleculeNet.
+
+00:00:38.070 --> 00:00:52.299
+Notice an important schema trap right away: the raw qHTS concentration table sits in AID 743085, whereas AID 743122 only holds a summary record.
+
+00:00:52.970 --> 00:01:07.306
+You inspect unit-cell symmetry and Matthews volume, stratify pLDDT confidence bands, refit four-parameter Hill curves on complete class 1.1 responses, and run XGBoost ECFP4 baselines.
+
+00:01:07.537 --> 00:01:18.118
+Three classic pitfalls show up repeatedly: mixing up biological dimers with asymmetric units, poorly constrained AC50 slopes, and random-split analogue leakage.
+
+00:01:18.770 --> 00:01:28.093
+By checking raw coordinates, raw dose-response points, and tree baselines side by side, teams avoid building campaigns on misleading summary scores.
+
+00:01:28.337 --> 00:01:34.694
+The labs serve computational scientists daily while giving programme and delivery leads clear audit questions.
+
+00:01:35.370 --> 00:01:44.074
+In the twelve-step biopharma funnel, this course powers steps two, three, and four: structure triage, hit identification, and lead optimisation.
+
+00:01:44.303 --> 00:01:52.410
+Reliable structural models, verified potencies, and trustworthy ADME predictions feed candidate nomination downstream.
+
+00:01:53.070 --> 00:01:59.363
+Open Module 1 to run the crystal solvent calculation, then progress to the PubChem capstone refit.
+

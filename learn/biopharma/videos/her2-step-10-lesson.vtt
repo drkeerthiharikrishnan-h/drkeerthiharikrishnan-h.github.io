@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.864
+Step ten covers regulatory review: asking agencies for marketing approval.
+
+00:00:05.100 --> 00:00:11.969
+Even against the same HER2 target, regulatory law routes chemical drugs and biologics down separate statutes.
+
+00:00:12.200 --> 00:00:17.128
+And CAR-T cell therapies split away completely to a different FDA centre.
+
+00:00:17.800 --> 00:00:26.419
+We query live openFDA Drugs at FDA files alongside the European Medicines Agency's complete medicines register.
+
+00:00:26.667 --> 00:00:35.755
+Lapatinib holds an NDA under the Food, Drug, and Cosmetic Act; trastuzumab and Enhertu hold BLAs under the Public Health Service Act.
+
+00:00:36.430 --> 00:00:48.249
+In Python, notice what fails to appear: searching CDER's Drugs at FDA database finds zero tisagenlecleucel records, because CAR-T is reviewed by FDA CBER.
+
+00:00:48.497 --> 00:00:55.473
+Over in Europe, EMA lists small molecules, antibodies, ADCs, and Kymriah together in one catalogue.
+
+00:00:56.130 --> 00:01:03.213
+Your modality determines your filing prefix, user fees, and which agency database tracks post-approval changes.
+
+00:01:03.860 --> 00:01:10.068
+Regulatory classification at Step 10 sets the legal track for Step 11 when patents expire.
+
+00:01:10.730 --> 00:01:14.634
+Run the Step 10 notebook to classify every application prefix.
+
+00:01:14.863 --> 00:01:21.498
+Report the exact total Drugs at FDA record counts for trastuzumab and lapatinib on Module 10.
+

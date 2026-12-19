@@ -1,0 +1,95 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.024
+This is aspirin. The International Stroke Trial tested it in 19,435 patients with suspected acute ischaemic stroke.
+
+00:00:09.300 --> 00:00:15.188
+The design was factorial. Half the patients were allocated aspirin, and half were allocated heparin.
+
+00:00:15.467 --> 00:00:18.965
+The question: did aspirin reduce deaths in the first 14 days?
+
+00:00:19.233 --> 00:00:23.756
+And does the trial's public patient file reproduce the numbers its authors printed?
+
+00:00:24.033 --> 00:00:28.748
+Here we work through the heparin comparison, step by step. The aspirin one is yours.
+
+00:00:29.470 --> 00:00:33.865
+The data is the trial's public file, version 2, from Edinburgh DataShare.
+
+00:00:34.103 --> 00:00:38.221
+One row is one randomised patient. These are the first five rows.
+
+00:00:38.470 --> 00:00:43.974
+The first surprise: the default encoding fails. So the notebook reads the file as Latin-1.
+
+00:00:44.203 --> 00:00:50.689
+Two columns matter here. RXHEP is the heparin allocated. ID14 is death at 14 days.
+
+00:00:51.370 --> 00:00:55.210
+Now the analysis, run in the notebook. Take one record: row 3.
+
+00:00:55.437 --> 00:01:00.557
+This patient's RXHEP code is H. The dictionary lists only M, L and N.
+
+00:01:00.803 --> 00:01:08.377
+H was the higher dose in the pilot phase. The main trial called it M. So the notebook counts L, M and H as heparin.
+
+00:01:08.603 --> 00:01:12.742
+ID14 for this patient is 0: alive at 14 days.
+
+00:01:12.970 --> 00:01:17.834
+The comparison is by allocation. Everyone allocated stays in the denominator.
+
+00:01:18.070 --> 00:01:26.475
+Run it for heparin. Of 9,717 patients allocated heparin, 876 died within 14 days.
+
+00:01:26.703 --> 00:01:31.887
+Of 9,718 allocated no heparin, 905 died.
+
+00:01:32.137 --> 00:01:36.403
+That is 9.02 percent against 9.31 percent.
+
+00:01:36.637 --> 00:01:45.170
+So 2.97 fewer deaths per 1000 with heparin, with a 95% interval from −5.1 to 11.1.
+
+00:01:45.403 --> 00:01:50.566
+Against the abstract of the 1997 report, all 5 heparin values match.
+
+00:01:51.230 --> 00:01:52.894
+So, the answer for heparin.
+
+00:01:53.130 --> 00:02:00.341
+9.02 percent of those allocated heparin died within 14 days, against 9.31 percent.
+
+00:02:00.563 --> 00:02:07.219
+About 3 fewer deaths per 1000. The interval includes zero, and the report called the difference non-significant.
+
+00:02:07.463 --> 00:02:14.205
+The counts and percentages reproduce from the file. The interval is the notebook's own; the abstract does not print it.
+
+00:02:14.430 --> 00:02:19.059
+The data paper's other printed counts are a separate test. That test is yours.
+
+00:02:19.730 --> 00:02:25.127
+Where does this sit? This site lays out twelve steps, from choosing the target to a medicine in use.
+
+00:02:25.363 --> 00:02:28.350
+This lab is step 9: Confirm at scale (Phase 3).
+
+00:02:28.597 --> 00:02:32.074
+Upstream is step 8: Does it work, and at which dose (Phase 2).
+
+00:02:32.297 --> 00:02:35.902
+Downstream is step 10: Submission and regulatory review.
+
+00:02:36.730 --> 00:02:41.295
+Your turn. Run the lab notebook. Its first cell downloads the corrected file.
+
+00:02:41.530 --> 00:02:50.255
+Make the same comparison for aspirin, by allocation. Then test the data paper's counts of hospitals, CT scans and patients over 80.
+
+00:02:50.497 --> 00:02:55.510
+Enter your six numbers on the module page, and write your answer in 300 words or fewer.
+

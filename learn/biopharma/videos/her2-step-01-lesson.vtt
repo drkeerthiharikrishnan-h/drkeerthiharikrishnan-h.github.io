@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.301
+Before a chemist synthesises a molecule or an engineer designs an antibody, the target protein itself dictates which drug classes can physically reach it.
+
+00:00:09.533 --> 00:00:21.864
+Human HER2 spans an extracellular surface segment from residue twenty-three to six hundred fifty-two, and an intracellular protein kinase pocket from seven hundred twenty to nine hundred eighty-seven.
+
+00:00:22.100 --> 00:00:34.772
+By contrast, CD19 has extracellular domains but zero catalytic kinase domain, explaining why CD19 requires biologics or CAR-T rather than oral pills.
+
+00:00:35.430 --> 00:00:42.641
+We load canonical JSON records for ERBB2 and CD19 straight from the open UniProt REST API.
+
+00:00:42.863 --> 00:00:50.543
+Feature annotations list signal peptides, topological segments, transmembrane helices, and enzymatic domains cleanly.
+
+00:00:50.763 --> 00:00:58.081
+Notice how the extracellular annotation begins right after the twenty-two-residue signal peptide, not at position one.
+
+00:00:58.760 --> 00:01:04.733
+In Python, the notebook filters both feature tables for topological domains and kinase domains.
+
+00:01:04.960 --> 00:01:11.403
+ERBB2 registers one conserved kinase domain inside the cell, whereas CD19 registers zero.
+
+00:01:11.627 --> 00:01:18.261
+Plotted side by side, only HER2 offers both a druggable surface epitope and a deep catalytic pocket.
+
+00:01:18.930 --> 00:01:27.506
+Antibodies and ADCs lock onto HER2 outside the membrane, while lapatinib and tucatinib cross into the cell to compete with ATP.
+
+00:01:27.730 --> 00:01:34.599
+Where a target like CD19 has no intracellular pocket, small-molecule kinase screens are non-starters.
+
+00:01:35.260 --> 00:01:38.695
+This sits at Step 1 of the twelve-step funnel: choose the target.
+
+00:01:38.927 --> 00:01:45.903
+Those validated domain boundaries pass directly downstream to Step 2, where we check three-dimensional structure confidence.
+
+00:01:46.560 --> 00:01:53.173
+Download and execute the Step 1 notebook to read ERBB2's full sequence length and exact molecular mass.
+
+00:01:53.393 --> 00:01:56.636
+Submit both computed figures on the Module 1 page.
+
