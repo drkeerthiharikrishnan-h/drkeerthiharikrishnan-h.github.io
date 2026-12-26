@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.699
+Step four translates lab candidates to human biology by measuring which patients carry the target alteration.
+
+00:00:06.933 --> 00:00:12.331
+Not every breast tumour amplifies ERBB2, so enrolling everyone dilutes clinical signal.
+
+00:00:12.567 --> 00:00:18.839
+We count high-level ERBB2 amplification across one thousand and seventy TCGA breast tumours.
+
+00:00:19.500 --> 00:00:25.345
+We query three cBioPortal endpoints for TCGA PanCancer Atlas breast cancer.
+
+00:00:25.567 --> 00:00:33.076
+Notice the trap: the discrete copy-number endpoint returns only altered rows and silently drops every neutral sample.
+
+00:00:33.300 --> 00:00:41.023
+Without fetching the separate one-thousand-seventy sample list as denominator, prevalence falsely calculates as one hundred percent.
+
+00:00:41.700 --> 00:00:53.199
+Merging amplified calls onto clinical patient IDs reveals fifty-five cases inside the canonical HER2 subtype, plus thirty-one in Luminal A and twenty-four in Luminal B.
+
+00:00:53.433 --> 00:00:56.932
+DNA amplification cuts across transcriptional classes.
+
+00:00:57.600 --> 00:01:01.653
+Antibodies and small molecules require true HER2 overexpression.
+
+00:01:01.900 --> 00:01:10.604
+Yet ADC bystander killing allowed T-DXd to extend into HER2-low patients who would never respond to trastuzumab alone.
+
+00:01:11.270 --> 00:01:15.985
+Translational genomics at Step 4 defines patient selection criteria.
+
+00:01:16.203 --> 00:01:21.089
+Next in Step 5, nonclinical safety sets the first safe human starting dose.
+
+00:01:21.770 --> 00:01:26.741
+Run the notebook to count every GISTIC plus-two sample against the full denominator.
+
+00:01:26.970 --> 00:01:30.789
+Enter the exact amplified count and percentage on Module 4.
+

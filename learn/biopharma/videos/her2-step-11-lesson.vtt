@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.912
+Step eleven asks how medicines actually reach hospitals and clinics at scale, and what happens when patents expire.
+
+00:00:07.133 --> 00:00:15.347
+Small molecules open cleanly to chemical generics, whereas biologics require biosimilarity under an antibody BLA.
+
+00:00:15.567 --> 00:00:23.652
+Meanwhile, CAR-T therapies depend on certified transplant centres and apheresis slots rather than pharmacy wholesalers.
+
+00:00:24.330 --> 00:00:31.669
+We query Drugs at FDA for lapatinib and trastuzumab sponsors, plus the FDA Drug Shortages API.
+
+00:00:31.897 --> 00:00:37.614
+Lapatinib records show Abbreviated New Drug Applications alongside the originator tablet.
+
+00:00:37.863 --> 00:00:43.261
+Trastuzumab shows competing global sponsors across multiple biologic filings.
+
+00:00:43.930 --> 00:00:54.149
+Filtering application prefixes reveals Pfizer, Amgen, Celltrion, Samsung Bioepis, Mylan, and Accord alongside Genentech and Daiichi Sankyo.
+
+00:00:54.397 --> 00:00:59.794
+In the sampled FDA shortage feed, zero active shortages hit HER2 therapies today.
+
+00:01:00.460 --> 00:01:13.644
+Competition slashes tablet prices fastest via ANDAs; biosimilars lower antibody budgets more gradually; and ADC plus CAR-T capacity still hinges on complex biomanufacturing.
+
+00:01:14.330 --> 00:01:21.178
+Once thousands of patients receive these therapies routinely in Step 11, rare safety signals emerge at scale.
+
+00:01:21.397 --> 00:01:24.127
+That triggers post-market surveillance at Step 12.
+
+00:01:24.800 --> 00:01:31.115
+Run the Step 11 notebook to count lapatinib generic ANDAs and total trastuzumab BLAs.
+
+00:01:31.333 --> 00:01:34.256
+Enter both exact integers on Module 11.
+
