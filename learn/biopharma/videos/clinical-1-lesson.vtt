@@ -1,0 +1,101 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.072
+Twelve people each took one oral dose of theophylline.
+
+00:00:03.333 --> 00:00:05.957
+Blood was drawn eleven times over about a day.
+
+00:00:06.233 --> 00:00:09.839
+The question: how much drug did each body see, and for how long?
+
+00:00:10.100 --> 00:00:15.220
+Peak concentration and total exposure are the first numbers read from a dosing study.
+
+00:00:15.500 --> 00:00:18.508
+They feed the dose range carried forward into Phase 2.
+
+00:00:19.230 --> 00:00:26.739
+The data is R's built-in theophylline dataset: 132 rows, twelve subjects, eleven samples each.
+
+00:00:26.963 --> 00:00:33.662
+Each row is one blood sample: hours since the dose, and the concentration in serum, in milligrams per litre.
+
+00:00:33.897 --> 00:00:38.825
+Subject 1's first sample, at time zero, already reads 0.74.
+
+00:00:39.063 --> 00:00:43.970
+Subjects 7 and 10 also start above zero. Nothing is dropped or corrected.
+
+00:00:44.630 --> 00:00:50.134
+Now the analysis, run in the notebook. Plot concentration against time for subject 1.
+
+00:00:50.363 --> 00:00:53.499
+The drug is absorbed, reaches a peak, and is then cleared.
+
+00:00:53.730 --> 00:00:58.679
+Cmax is the highest concentration observed, and Tmax is when it was observed.
+
+00:00:58.897 --> 00:01:04.891
+Both are read straight from the data: 10.5 milligrams per litre, at 1.12 hours.
+
+00:01:05.130 --> 00:01:10.570
+Total exposure is the area under the curve. The notebook adds one slice per pair of samples.
+
+00:01:10.797 --> 00:01:16.045
+A straight-line trapezoid while concentration rises, and a log trapezoid while it falls.
+
+00:01:16.295 --> 00:01:23.079
+Slice by slice, the area up to the last sample comes to 147.2 hour milligrams per litre.
+
+00:01:23.297 --> 00:01:28.502
+On a log scale, the tail lies close to a straight line. The notebook keeps the last three points.
+
+00:01:28.730 --> 00:01:37.157
+Their slope gives a rate constant of 0.0485 per hour, and a half-life of 14.3 hours for this subject.
+
+00:01:37.397 --> 00:01:41.429
+Sampling stopped at 24.37 hours, but drug remained.
+
+00:01:41.663 --> 00:01:53.631
+The area beyond is the last concentration, 3.28, divided by the rate constant. That adds 67.7, for a total to infinity of 214.9.
+
+00:01:53.863 --> 00:02:02.845
+Each value for subject 1 lands inside the rounding of the published table. Across the whole lab, 26 of 26 published values match.
+
+00:02:03.490 --> 00:02:05.581
+So, the answer for subject 1.
+
+00:02:05.823 --> 00:02:11.135
+The drug peaked at 10.5 milligrams per litre, 1.12 hours after the dose.
+
+00:02:11.357 --> 00:02:15.197
+After that, the level fell by half about every 14.3 hours.
+
+00:02:15.423 --> 00:02:23.253
+Total exposure was 147.2 up to the last sample, and 214.9 once the tail is added.
+
+00:02:23.490 --> 00:02:28.525
+About 31 percent comes from the fitted tail, so the estimate rests heavily on that fit.
+
+00:02:29.190 --> 00:02:33.542
+Where does this sit? The site maps twelve steps from target choice to patient use.
+
+00:02:33.790 --> 00:02:36.777
+This lab is step seven: first in people, Phase 1.
+
+00:02:37.023 --> 00:02:40.522
+Upstream is step six: make it. Process, tests and supply.
+
+00:02:40.757 --> 00:02:44.639
+Downstream is step eight: does it work, and at which dose. Phase 2.
+
+00:02:44.857 --> 00:02:48.057
+These exposure numbers guide dose-range selection next.
+
+00:02:48.720 --> 00:02:52.901
+Your turn. Download the notebook and data, and run all twelve subjects.
+
+00:02:53.120 --> 00:02:56.064
+Then enter your summary values on the module page.
+

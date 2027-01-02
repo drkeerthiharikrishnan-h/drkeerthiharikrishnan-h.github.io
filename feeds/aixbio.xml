@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI × Bio · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/aixbio.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;AI × Bio&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 02 Jan 2027 06:55:33 GMT</lastBuildDate>
+  <item>
+    <title>Generating COL1A2 Protein Barcodes from Vertebrate Genome Data</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.22.775676v1</link>
+    <guid isPermaLink="false">a0aa1de2abe6</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.22.775676v1">bioRxiv bioinformatics</source>
+    <description>As the dominant bone protein across vertebrates, Type I collagen (COL1) is a valuable taxonomic and phylogenetic information source. Owing to their superior stability and reliability over DNA-based methods, COL1-based approaches are increasingly being employed for phylogenetic placement and…</description>
+  </item>
+  <item>
+    <title>Optimal transport uncovers sex-specific aging trajectories from scRNA-seq data</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.21.775844v1</link>
+    <guid isPermaLink="false">906444cc250d</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.21.775844v1">bioRxiv bioinformatics</source>
+    <description>Aging is a sex-specific process: in mammals, females typically outlive males, and many age-associated diseases have sex-biased prevalence and presentation, yet the cellular mechanisms underlying these differences remain poorly understood. Single-cell aging atlases capture only static snapshots…</description>
+  </item>
+  <item>
+    <title>Metacell pretraining accelerates and improves representation learning from single-cell transcriptomes</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.21.775772v1</link>
+    <guid isPermaLink="false">0e943b3c1b5d</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.21.775772v1">bioRxiv bioinformatics</source>
+    <description>The scale and sparsity of single-cell transcriptomes hinder efficient biological representation learning. We introduce MetacellFormer, pretrained on metacells that aggregate transcriptionally similar cells. Aggregation reduced sparsity, sharpened cell-type marker signals and increased…</description>
+  </item>
+  <item>
+    <title>BulkLMM: Real-time genome scans for multiple quantitative traits using linear mixed models</title>
+    <link>https://www.biorxiv.org/content/10.1101/2023.12.20.572698v2</link>
+    <guid isPermaLink="false">0bf0832d077a</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.1101/2023.12.20.572698v2">bioRxiv bioinformatics</source>
+    <description>Advances in high-throughput phenotyping enable the measurement of thousands of quantitative traits in the same individuals, creating a need for efficient genome-wide association scans. Linear mixed models (LMMs) account for genetic relatedness, but scanning each trait separately is…</description>
+  </item>
+  <item>
+    <title>The Dirichlet (Alpha)-Multinomial Distribution as a model in Genomics and the utility of Artificial Intelligence in exploring gene interaction and epigenetics of depression, anxiety and Chronic Pain: development of a preliminary model</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.20.775540v1</link>
+    <guid isPermaLink="false">f9e03b3f539d</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.20.775540v1">bioRxiv bioinformatics</source>
+    <description>The Biopsychosocial Model (BPSM) in medical science and practice has significant utility. An expansion of how the model could be applied specifically in chronic pain condition such as Depression has been presented previously. This paper takes a focussed, reductionist approach to explore the…</description>
+  </item>
+  <item>
+    <title>Comprehensive evaluation of single-cell data integration benchmarking</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.21.764948v1</link>
+    <guid isPermaLink="false">304fafd27e33</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.21.764948v1">bioRxiv bioinformatics</source>
+    <description>The accessibility of single-cell technologies has led to large datasets comprising numerous samples across different technologies, conditions, and experiments. Data integration, the removal of technical (batch) effects between cells arising from differences in technologies, protocols, or…</description>
+  </item>
+  <item>
+    <title>Rectangle: robust and scalable multiscale deconvolution informed by single-cell RNA sequencing data</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.07.07.736950v2</link>
+    <guid isPermaLink="false">046399199ae5</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.07.07.736950v2">bioRxiv bioinformatics</source>
+    <description>Bulk RNA-seq enables effective profiling of large cohorts and complex experimental designs, but current single-cell-informed deconvolution methods incompletely resolve closely related cell phenotypes, do not scale efficiently to large transcriptomics datasets, or fail to account for cellular…</description>
+  </item>
+  <item>
+    <title>Raw-count embeddings and joint pretraining improve single-cell foundation models</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.06.29.735389v2</link>
+    <guid isPermaLink="false">a1be624787cf</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.06.29.735389v2">bioRxiv bioinformatics</source>
+    <description>Single-cell transformer foundation models have grown to hundreds of millions of parameters, yet the preprocessing choices that underlie them, including gene ranking and library-size normalisation, have not been systematically benchmarked. Comparing nine input and pretraining strategies in a…</description>
+  </item>
+  <item>
+    <title>Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport</title>
+    <link>https://arxiv.org/abs/2612.50998v1</link>
+    <guid isPermaLink="false">a2b220ffc635</guid>
+    <pubDate>Thu, 31 Dec 2026 17:52:08 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50998v1">arXiv q-bio.QM</source>
+    <description>Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport and is itself regulated by auxin. This first part of a two-part study considers the up-the-gradient hypothesis for PIN regulation, in which cells…</description>
+  </item>
+  <item>
+    <title>Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?</title>
+    <link>https://arxiv.org/abs/2612.50934v1</link>
+    <guid isPermaLink="false">57e413a0472f</guid>
+    <pubDate>Thu, 31 Dec 2026 17:15:38 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50934v1">arXiv cs.LG</source>
+    <description>When a statistical model is refitted on new data, which few numbers should it export to update a frozen pretrained network without sharing raw observations? We formulate this problem, regular-to-singular transfer (R2S), in prediction space, because the parameters of the two models are not…</description>
+  </item>
+  <item>
+    <title>Stiffness and sloppiness in simple information theoretic optimization problems</title>
+    <link>https://arxiv.org/abs/2612.50521v1</link>
+    <guid isPermaLink="false">dd4b9dd7dbbb</guid>
+    <pubDate>Thu, 31 Dec 2026 13:56:48 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50521v1">arXiv q-bio.QM</source>
+    <description>It is an old idea that the brain encodes sensory data to maximize information transmission with limited resources. Simple examples include matching the correlations of multidimensional signals or the probability distribution of a single variable to the corresponding structures in the limiting…</description>
+  </item>
+  <item>
+    <title>CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction</title>
+    <link>https://arxiv.org/abs/2612.50396v1</link>
+    <guid isPermaLink="false">bb02318e3c1d</guid>
+    <pubDate>Thu, 31 Dec 2026 12:44:16 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50396v1">arXiv cs.LG</source>
+    <description>Virtual cell models aim to predict how cells respond to perturbations. Cytokine perturbations activate receptor-mediated signaling pathways that regulate gene expression and downstream protein changes, which are important to immune responses and intercellular communication. Despite recent…</description>
+  </item>
+  <item>
+    <title>A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit</title>
+    <link>https://arxiv.org/abs/2612.50374v1</link>
+    <guid isPermaLink="false">a346a32b22be</guid>
+    <pubDate>Thu, 31 Dec 2026 12:31:44 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50374v1">arXiv q-bio.QM</source>
+    <description>The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell. Optical indicators report voltage as a brightness, which also depends on expression, illumination,…</description>
+  </item>
+  <item>
+    <title>A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction</title>
+    <link>https://arxiv.org/abs/2612.50359v1</link>
+    <guid isPermaLink="false">e8ac5dd860a1</guid>
+    <pubDate>Thu, 31 Dec 2026 12:20:32 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50359v1">arXiv q-bio.QM</source>
+    <description>Accurate prediction of RNA secondary structure is a fundamental yet challenging task in computational biology, crucial for deciphering RNA's functional capabilities. While recent deep learning methods show promise, they are often limited by their failure to explicitly integrate structural…</description>
+  </item>
+  <item>
+    <title>Transposons-endowed chromosome-naive initiation networks delineate transcriptomic identity signatures of development, aging, and aging-associated disorders across 21 human brain regions</title>
+    <link>https://arxiv.org/abs/2612.50318v1</link>
+    <guid isPermaLink="false">d9a13e1c1a86</guid>
+    <pubDate>Thu, 31 Dec 2026 11:57:44 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50318v1">arXiv q-bio.QM</source>
+    <description>Gene expression markers of adult brain regions were examined for region to region identity among 1122 HAP constituents. During the human embryo developmental sequence from 1 cell embryo through multilineage-marker-expressing cells, embryonic stem cells and neural stem cells, 72%, 90% and 95% of…</description>
+  </item>
+  <item>
+    <title>Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach</title>
+    <link>https://arxiv.org/abs/2612.50269v1</link>
+    <guid isPermaLink="false">6e264a130cf7</guid>
+    <pubDate>Thu, 31 Dec 2026 11:24:10 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.50269v1">arXiv cs.LG</source>
+    <description>Generative diffusion models typically learn the underlying structure of a target distribution from data, even when substantial prior knowledge about that structure is available. Encoding this knowledge directly in the dynamics can constrain the states a sampler visits, even when the learned…</description>
+  </item>
+  <item>
+    <title>CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks</title>
+    <link>https://arxiv.org/abs/2612.49864v1</link>
+    <guid isPermaLink="false">bb982639ef2a</guid>
+    <pubDate>Thu, 31 Dec 2026 06:08:25 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.49864v1">arXiv q-bio.QM</source>
+    <description>Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene…</description>
+  </item>
+  <item>
+    <title>Deep generative modeling of protein-ligand induced fit with Riemannian diffusion bridges</title>
+    <link>https://arxiv.org/abs/2612.49822v1</link>
+    <guid isPermaLink="false">51cccbad4aab</guid>
+    <pubDate>Thu, 31 Dec 2026 05:29:29 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.49822v1">arXiv q-bio.QM</source>
+    <description>Predicting how a ligand binds to a protein requires locating the binding site and accommodating conformational changes in both molecules. Here we introduce Rifit, a generative model of protein-ligand induced fit that predicts the bound complex from the structures of the individual partners…</description>
+  </item>
+  <item>
+    <title>Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport</title>
+    <link>https://arxiv.org/abs/2612.49772v1</link>
+    <guid isPermaLink="false">2a6dba32bf93</guid>
+    <pubDate>Thu, 31 Dec 2026 04:32:54 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.49772v1">arXiv q-bio.QM</source>
+    <description>Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences…</description>
+  </item>
+  <item>
+    <title>The structural origins of predictability in microbial communities</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.21.775755v1</link>
+    <guid isPermaLink="false">af97b7cdd00f</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.21.775755v1">bioRxiv systems biology</source>
+    <description>A central strategy in biology is to understand complex systems from their parts and the interactions among them. This bottom-up approach rests on the assumption that information about the parts allows us to understand the behavior of the whole. Combining experiments on microbial communities with…</description>
+  </item>
+  <item>
+    <title>De novo discovery of multicellular circuits</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.30.777590v1</link>
+    <guid isPermaLink="false">4aa36fe8dc92</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.30.777590v1">bioRxiv systems biology</source>
+    <description>Tissue homeostasis, development, and immunity emerge from multicellular circuits of interacting cells. While specific circuits have been investigated in depth, multicellular circuit design space is vast and largely unexplored. Here we introduce Teloscope, a scalable computational framework for…</description>
+  </item>
+  <item>
+    <title>An in vitro and in vivo N-glycoproteome Turnover Atlas Decodes Functional Glycan States</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.28.777120v2</link>
+    <guid isPermaLink="false">ab3188285dce</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.28.777120v2">bioRxiv systems biology</source>
+    <description>Glycoproteomics focused on abundance measurements cannot distinguish N-glycan processing intermediates from states retained on mature proteins. Using metabolic labeling and mass spectrometry, we measured site-specific glycoproteomic turnover across 12 human cancer cell lines and 15 mouse…</description>
+  </item>
+  <item>
+    <title>Respiro-fermentative metabolism is supported by populations of mitochondria with distinct metabolic activities</title>
+    <link>https://www.biorxiv.org/content/10.64898/2026.12.30.777475v1</link>
+    <guid isPermaLink="false">7ba8a38c6730</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.biorxiv.org/content/10.64898/2026.12.30.777475v1">bioRxiv systems biology</source>
+    <description>Understanding how cells function as integrated systems is a major challenge for biology. Here we use the Yeast Respiratory Oscillation to explore how metabolism and cellular function are coordinated as populations of nutrient-limited cells transition from respiratory to respiro-fermentative…</description>
+  </item>
+  <item>
+    <title>Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces</title>
+    <link>https://arxiv.org/abs/2612.49433v1</link>
+    <guid isPermaLink="false">72fecbbb72a4</guid>
+    <pubDate>Wed, 30 Dec 2026 22:38:37 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.49433v1">arXiv cs.LG</source>
+    <description>We study message passing algorithms for graphs embedded on surfaces. While existing topological deep learning methods view graphs as topological spaces, we make use of the topology of their embeddings. In applications such as drug design, our topological encoding captures crucial stereochemical…</description>
+  </item>
+  <item>
+    <title>Visualizing the Evolution of High-Dimensional Data with Temporal UMAP</title>
+    <link>https://arxiv.org/abs/2612.48599v1</link>
+    <guid isPermaLink="false">630dfb90dfed</guid>
+    <pubDate>Wed, 30 Dec 2026 15:04:41 GMT</pubDate>
+    <source url="https://arxiv.org/abs/2612.48599v1">arXiv cs.LG</source>
+    <description>Nonlinear dimensionality reduction is a crucial tool for exploring complex, high-dimensional datasets across the sciences. Such data often represent an evolution over time, in which groups shift, split, diverge, or recombine. Yet few methods display such data in a way that is faithful both to…</description>
+  </item>
+</channel>
+</rss>

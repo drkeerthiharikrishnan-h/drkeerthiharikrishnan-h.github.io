@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Research &amp; science · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/science.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;Research &amp; science&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 02 Jan 2027 06:55:33 GMT</lastBuildDate>
+  <item>
+    <title>Honest errors or fraud? AI audits of scientific papers raise host of questions</title>
+    <link>https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</link>
+    <guid isPermaLink="false">d80a30cbf72e</guid>
+    <pubDate>Wed, 30 Dec 2026 02:45:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">Science</source>
+    <description>Deluge of ambiguous study errors found by AI could overwhelm the ability of humans to follow up</description>
+  </item>
+  <item>
+    <title>Our best News photography of 2026</title>
+    <link>https://www.science.org/content/article/our-best-news-photography-2026</link>
+    <guid isPermaLink="false">d5bdd28751ff</guid>
+    <pubDate>Tue, 29 Dec 2026 11:35:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/our-best-news-photography-2026">Science</source>
+    <description>Science ’s Digital Media team selects some of its favorite visuals that helped tell compelling stories</description>
+  </item>
+  <item>
+    <title>In This Issue</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/iti5226123?af=R</link>
+    <guid isPermaLink="false">ed1b5917e92e</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/iti5226123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026.</description>
+  </item>
+  <item>
+    <title>Lab animals may have bad psychedelic trips that confound hallucinogen studies</title>
+    <link>https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies</link>
+    <guid isPermaLink="false">bfba895fd652</guid>
+    <pubDate>Tue, 29 Dec 2026 01:27:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies">Science</source>
+    <description>Concerns about “set and setting” should guide testing of the drugs in nonhuman species, some researchers argue</description>
+  </item>
+  <item>
+    <title>X-PIE: ensemble modeling of protein interaction heterogeneity from in-cell cross-linking mass spectrometry</title>
+    <link>https://www.nature.com/articles/s41592-026-03378-2</link>
+    <guid isPermaLink="false">279877480708</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.nature.com/articles/s41592-026-03378-2">Nature Methods</source>
+    <description>Nature Methods, Published online: 29 December 2026; doi:10.1038/s41592-026-03378-2 X-PIE is an automated integrative framework that transforms in-cell cross-linking mass spectrometry data into structural models of protein complexes, revealing how proteins interact in their native environment.</description>
+  </item>
+  <item>
+    <title>LongcallD: joint calling and phasing of small, structural and mosaic variants from long reads</title>
+    <link>https://www.nature.com/articles/s41592-026-03423-0</link>
+    <guid isPermaLink="false">ac896b07f23c</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.nature.com/articles/s41592-026-03423-0">Nature Methods</source>
+    <description>Nature Methods, Published online: 29 December 2026; doi:10.1038/s41592-026-03423-0 LongcallD accurately calls small and structural germline variants or low frequency somatic variants by joint local read realignment through all variant types.</description>
+  </item>
+  <item>
+    <title>Rapid, accurate long- and short-read mapping to large pangenome graphs with vg Giraffe</title>
+    <link>https://www.nature.com/articles/s41592-026-03384-4</link>
+    <guid isPermaLink="false">3c6a616f9f5e</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.nature.com/articles/s41592-026-03384-4">Nature Methods</source>
+    <description>Nature Methods, Published online: 29 December 2026; doi:10.1038/s41592-026-03384-4 This study introduces an updated version of the Giraffe software that maps both long and short reads to pangenome graphs, leading to enhanced genome variation analysis.</description>
+  </item>
+  <item>
+    <title>The most compelling Science News stories of 2026—as picked by our editors</title>
+    <link>https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors</link>
+    <guid isPermaLink="false">f1b3e2d559d8</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors">Science</source>
+    <description>From deepfakes to ancient dogs, these are the articles that stuck with our News editors this year</description>
+  </item>
+  <item>
+    <title>Springer Nature websites offline for days after cyberattack</title>
+    <link>https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</link>
+    <guid isPermaLink="false">35799d0e9f4d</guid>
+    <pubDate>Mon, 28 Dec 2026 01:20:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack">Science</source>
+    <description>Minimal information offered about protracted outage raises questions and frustration</description>
+  </item>
+  <item>
+    <title>El Niño brings severe drought to the Amazon, sparking thousands of fires</title>
+    <link>https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires</link>
+    <guid isPermaLink="false">785aafb1177c</guid>
+    <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires">Science</source>
+    <description>As major lakes dry up, scientists worry about the region’s ecosystems</description>
+  </item>
+  <item>
+    <title>Bioengineered algal lipids enriched in medium- and long-chain triglycerides, linoleate and sn-2 palmitate for human milk fat substitutes</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/pnas.2635030123?af=R</link>
+    <guid isPermaLink="false">ace47ba0d8fc</guid>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/pnas.2635030123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026. SignificanceConventional infant formulas rely on vegetable oil blends to supply vital calories for infant growth and development. These lipids fail to replicate the distinct molecular structure of human milk…</description>
+  </item>
+  <item>
+    <title>An underlying bistability sets amplitude and explains temperature compensation in the cyanobacterial circadian clock</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/pnas.2617605123?af=R</link>
+    <guid isPermaLink="false">310f4cd53d0b</guid>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/pnas.2617605123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026. SignificanceCircadian clocks are biological oscillators that anticipate the day-night cycle. The 24-h time scale of the clock is remarkably insensitive to temperature owing to compensatory changes in amplitude…</description>
+  </item>
+  <item>
+    <title>A pair of ARFs modulate soil microbiome assembly and disease susceptibility by regulating tomato root acylsugar synthesis and exudation</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/pnas.2635738123?af=R</link>
+    <guid isPermaLink="false">2b24276afd5b</guid>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/pnas.2635738123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026. SignificancePlants shape the rhizosphere microbiome through root-secreted metabolites, yet the regulatory mechanisms controlling these chemical outputs remain poorly understood. We show that auxin signaling…</description>
+  </item>
+  <item>
+    <title>Bacteriophage tailspike depolymerases function as exogenously derived opsonins</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/pnas.2611568123?af=R</link>
+    <guid isPermaLink="false">8bf29e8c7c8d</guid>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/pnas.2611568123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026. SignificanceBacterial pathogens evade immune detection through rapidly diversifying surface polysaccharides that limit phagocyte recognition. Here we reveal that bacteriophage tailspike proteins act as…</description>
+  </item>
+  <item>
+    <title>Fine-tuning of tetrapyrrole biosynthesis through the FRS5–FRS9–HEMC axis coordinates light-dependent growth and defense in plants</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/pnas.2622301123?af=R</link>
+    <guid isPermaLink="false">cb0a922a27ea</guid>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/pnas.2622301123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026. SignificanceSinglet oxygen (1O2) is the dominant reactive oxygen species produced in chloroplasts that causes photo-oxidative damage under stress conditions. Over the past decades, substantial progress using…</description>
+  </item>
+  <item>
+    <title>Early Fc-effector antibody signatures impact COVID-19 disease trajectory</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/pnas.2613533123?af=R</link>
+    <guid isPermaLink="false">9950ff6d7409</guid>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/pnas.2613533123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026. SignificanceBy leveraging a cohort of immunologically naïve patients from the first pandemic wave of SARS-CoV-2 in Spain, this study identifies divergent early immune trajectories that shape COVID-19 disease…</description>
+  </item>
+  <item>
+    <title>Correction for Huo et al., Hierarchical behavior control by a single class of interneurons</title>
+    <link>https://www.pnas.org/doi/abs/10.1073/pnas.2641480123?af=R</link>
+    <guid isPermaLink="false">43b4789ec812</guid>
+    <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+    <source url="https://www.pnas.org/doi/abs/10.1073/pnas.2641480123?af=R">PNAS</source>
+    <description>Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026.</description>
+  </item>
+  <item>
+    <title>AI medical advice can turn dangerous when patients push back</title>
+    <link>https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back</link>
+    <guid isPermaLink="false">fc38b7f414e4</guid>
+    <pubDate>Thu, 24 Dec 2026 02:00:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back">Science</source>
+    <description>One model offered a suicidal “patient” a crisis line and gun choices—in the same message</description>
+  </item>
+  <item>
+    <title>The closest known relative of dinosaurs was a fierce nighttime hunter</title>
+    <link>https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter</link>
+    <guid isPermaLink="false">219feab81a7a</guid>
+    <pubDate>Thu, 24 Dec 2026 01:15:00 GMT</pubDate>
+    <source url="https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter">Science</source>
+    <description>New fossils out of Argentina shed light on the origin of dinos</description>
+  </item>
+  <item>
+    <title>Architectures of genetic therapy: Innovation in epilepsy</title>
+    <link>https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes</link>
+    <guid isPermaLink="false">ed1a008e019f</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes">Cell</source>
+    <description>In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory chemogenetic receptor, reducing seizure frequency by 92.6% in three adults with temporal lobe epilepsy. This Preview places the study within the broader context…</description>
+  </item>
+  <item>
+    <title>A vitamin checkpoint for antitumor CD8+ T cells</title>
+    <link>https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes</link>
+    <guid isPermaLink="false">aafbd75fa91a</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes">Cell</source>
+    <description>In this issue of Cell, Chen and colleagues identify vitamin B2 (VB2) competition as a mechanism of metabolic immune evasion. Differential expression of VB2 transporters between tumor cells and CD8⁺ T cells limits T cell nutrient uptake, weakens antioxidant defenses, and increases susceptibility…</description>
+  </item>
+  <item>
+    <title>Inducing cancer ferroptosis with chemical probes in vivo</title>
+    <link>https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes</link>
+    <guid isPermaLink="false">0e445cf8e9b7</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.cell.com/cell/fulltext/S0092-8674(26)01396-6?rss=yes">Cell</source>
+    <description>In this issue of Cell, Naowarojna et al. and Pan et al. report chemical probes for inducing ferroptosis in mouse cancer models. These probes will define cancer contexts for which ferroptosis may be an effective therapeutic approach and suggest that this mode of cell death can be safely and…</description>
+  </item>
+  <item>
+    <title>The gut microbiome: A window to the cancer-bearing host</title>
+    <link>https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes</link>
+    <guid isPermaLink="false">ec73aacbb92d</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes">Cell</source>
+    <description>In this issue of Cell, Yang et al. establish a large, real-world, pan-cancer microbiome cohort, distinguishing shared and cancer-specific microbial alterations and extending clinical relevance beyond immune checkpoint inhibitors. Their findings motivate prospective studies evaluating microbiome…</description>
+  </item>
+  <item>
+    <title>A scent of safety in numbers</title>
+    <link>https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes</link>
+    <guid isPermaLink="false">b14b40d600e0</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.cell.com/cell/fulltext/S0092-8674(26)01402-9?rss=yes">Cell</source>
+    <description>In this issue of Cell, Yuan et al. show that communal oviposition in locust depends on egg-associated bacteria producing a volatile that deters predators. Uncovering the molecular mechanisms underlying its production and detection across bacteria, locusts and ants, they reveal how microbial…</description>
+  </item>
+  <item>
+    <title>Habitat for immunity: How the gut environment shapes long-lived IgA responses to microbiota versus enteropathogens</title>
+    <link>https://www.cell.com/cell/fulltext/S0092-8674(26)01411-X?rss=yes</link>
+    <guid isPermaLink="false">0be1c305d7a8</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://www.cell.com/cell/fulltext/S0092-8674(26)01411-X?rss=yes">Cell</source>
+    <description>This review covers the development and biology of IgA, the antibody most abundant and critical for mucosal immunity. Further, a model is proposed for making long-lived IgA plasma cells that may help with the development of vaccines toward durable, sterilizing mucosal immunity.</description>
+  </item>
+</channel>
+</rss>

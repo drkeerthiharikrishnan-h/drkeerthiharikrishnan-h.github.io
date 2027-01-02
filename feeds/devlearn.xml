@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>For developers · Reading room · Keerthi Harikrishnan</title>
+  <link>https://drkeerthiharikrishnan-h.github.io/#reading</link>
+  <atom:link href="https://drkeerthiharikrishnan-h.github.io/feeds/devlearn.xml" rel="self" type="application/rss+xml"/>
+  <description>Links from the reading room, bucket &quot;For developers&quot;. Titles and summaries belong to their publishers.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 02 Jan 2027 06:55:33 GMT</lastBuildDate>
+  <item>
+    <title>Quoting Ben Collins</title>
+    <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+    <guid isPermaLink="false">168660d08f8a</guid>
+    <pubDate>Fri, 01 Jan 2027 01:39:12 GMT</pubDate>
+    <source url="https://simonwillison.net/2027/Jan/1/ben-collins/">Simon Willison</source>
+    <description>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their…</description>
+  </item>
+  <item>
+    <title>unkernel</title>
+    <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+    <guid isPermaLink="false">9d7aaf9ef115</guid>
+    <pubDate>Thu, 31 Dec 2026 23:47:39 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/31/unkernel/">Simon Willison</source>
+    <description>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that…</description>
+  </item>
+  <item>
+    <title>Grok 5 and River-1-Base</title>
+    <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+    <guid isPermaLink="false">c2b6600967b8</guid>
+    <pubDate>Thu, 31 Dec 2026 23:33:36 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Simon Willison</source>
+    <description>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal…</description>
+  </item>
+  <item>
+    <title>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+    <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+    <guid isPermaLink="false">5ad9c8e16bd3</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <source url="https://huggingface.co/blog/agentic-resource-discovery">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+    <link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
+    <guid isPermaLink="false">edee93f30c08</guid>
+    <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+    <source url="https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/">GitHub Blog</source>
+    <description>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>Datasette video advent calendar retrospective</title>
+    <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+    <guid isPermaLink="false">3972643515e2</guid>
+    <pubDate>Tue, 29 Dec 2026 20:24:35 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">Simon Willison</source>
+    <description>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.…</description>
+  </item>
+  <item>
+    <title>Re-architecting GitHub’s DNS: Building a simpler, more resilient stack</title>
+    <link>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</link>
+    <guid isPermaLink="false">fd9c32f41659</guid>
+    <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+    <source url="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/">GitHub Blog</source>
+    <description>When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first…</description>
+  </item>
+  <item>
+    <title>Publishing Git repos with a static site generator</title>
+    <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+    <guid isPermaLink="false">6e3663b288d7</guid>
+    <pubDate>Sun, 27 Dec 2026 12:25:25 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/27/git-repos-static/">Simon Willison</source>
+    <description>Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's &quot; dumb protocol &quot;, which supports serving a read-only copy of a repository using static file served over…</description>
+  </item>
+  <item>
+    <title>Endings and Beginnings</title>
+    <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+    <guid isPermaLink="false">40118361cbcd</guid>
+    <pubDate>Sun, 27 Dec 2026 11:54:04 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">Simon Willison</source>
+    <description>Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience…</description>
+  </item>
+  <item>
+    <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+    <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+    <guid isPermaLink="false">9d754b9771f2</guid>
+    <pubDate>Sun, 27 Dec 2026 10:05:56 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/27/hn-51072289/">Simon Willison</source>
+    <description>My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade…</description>
+  </item>
+  <item>
+    <title>Quoting Sholto Douglas, Anthropic</title>
+    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+    <guid isPermaLink="false">b3886b43aaf5</guid>
+    <pubDate>Sat, 26 Dec 2026 05:10:47 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Simon Willison</source>
+    <description>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it,…</description>
+  </item>
+  <item>
+    <title>Pelican brass band Christmas carols</title>
+    <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+    <guid isPermaLink="false">0012ea027fa8</guid>
+    <pubDate>Fri, 25 Dec 2026 15:45:33 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/25/pelican-brass-band/">Simon Willison</source>
+    <description>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</description>
+  </item>
+  <item>
+    <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+    <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+    <guid isPermaLink="false">3b132929b84c</guid>
+    <pubDate>Fri, 25 Dec 2026 11:31:54 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">Simon Willison</source>
+    <description>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…</description>
+  </item>
+  <item>
+    <title>datasette-sparklines 0.1</title>
+    <link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
+    <guid isPermaLink="false">4c2a56072404</guid>
+    <pubDate>Fri, 25 Dec 2026 08:57:27 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/25/datasette-sparklines/">Simon Willison</source>
+    <description>Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette</description>
+  </item>
+  <item>
+    <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
+    <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+    <guid isPermaLink="false">4d07a2b25280</guid>
+    <pubDate>Thu, 24 Dec 2026 22:58:15 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/24/dbshare-town/">Simon Willison</source>
+    <description>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite,…</description>
+  </item>
+  <item>
+    <title>Datasette Edit (Datasette Advent Day 23)</title>
+    <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
+    <guid isPermaLink="false">04d25fada07d</guid>
+    <pubDate>Wed, 23 Dec 2026 23:55:15 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/23/datasette-edit/">Simon Willison</source>
+    <description>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but…</description>
+  </item>
+  <item>
+    <title>Quoting Boris Cherny</title>
+    <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+    <guid isPermaLink="false">8d10c6c1cc01</guid>
+    <pubDate>Wed, 23 Dec 2026 10:29:47 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/23/boris-cherny/">Simon Willison</source>
+    <description>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built…</description>
+  </item>
+  <item>
+    <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
+    <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
+    <guid isPermaLink="false">1aa36ffe7320</guid>
+    <pubDate>Tue, 22 Dec 2026 23:58:27 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">Simon Willison</source>
+    <description>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with…</description>
+  </item>
+  <item>
+    <title>datasette-export-database 0.3a3</title>
+    <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
+    <guid isPermaLink="false">919d2eb6bf3f</guid>
+    <pubDate>Tue, 22 Dec 2026 23:57:20 GMT</pubDate>
+    <source url="https://simonwillison.net/2026/Dec/22/datasette-export-database/">Simon Willison</source>
+    <description>Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</description>
+  </item>
+  <item>
+    <title>What if your data analytics agent can learn in between requests?</title>
+    <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+    <guid isPermaLink="false">dbd5e947011a</guid>
+    <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+    <source url="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">GitHub Blog</source>
+    <description>This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+    <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+    <guid isPermaLink="false">6576477da317</guid>
+    <pubDate>Mon, 21 Dec 2026 18:12:39 GMT</pubDate>
+    <source url="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>Highlights from Git 2.98</title>
+    <link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+    <guid isPermaLink="false">db3041f91433</guid>
+    <pubDate>Mon, 21 Dec 2026 17:30:16 GMT</pubDate>
+    <source url="https://blog.github.com/open-source/git/highlights-from-git-2-98/">GitHub Blog</source>
+    <description>Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+    <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+    <guid isPermaLink="false">d7185ea5b9e1</guid>
+    <pubDate>Mon, 21 Dec 2026 17:08:49 GMT</pubDate>
+    <source url="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck">Hugging Face blog</source>
+  </item>
+  <item>
+    <title>These are the Copilot skills GitHub employees use every day</title>
+    <link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
+    <guid isPermaLink="false">5ee45df49d7e</guid>
+    <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
+    <source url="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/">GitHub Blog</source>
+    <description>Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>Adding custom CodeQL queries to Code Scanning</title>
+    <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link>
+    <guid isPermaLink="false">73873f474fc5</guid>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+    <source url="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/">GitHub Blog</source>
+    <description>Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .</description>
+  </item>
+</channel>
+</rss>

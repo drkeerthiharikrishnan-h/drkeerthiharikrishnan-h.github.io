@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.435
+Step six asks how a medicine is made consistently at scale.
+
+00:00:03.667 --> 00:00:12.669
+Real commercial GMP batch sheets are trade secrets, so we combine live FDA label storage facts with a clear synthetic batch table.
+
+00:00:12.900 --> 00:00:22.991
+Comparing small-molecule synthesis against CHO antibodies, ADCs, and patient-specific CAR-T explains why supply chains diverge.
+
+00:00:23.670 --> 00:00:34.699
+Live openFDA Description and Storage sections confirm room-temperature stability for oral lapatinib tablets versus two-to-eight degree refrigeration for trastuzumab.
+
+00:00:34.937 --> 00:00:41.315
+For an ADC like Enhertu, the label adds light-protected storage and linker conjugation controls.
+
+00:00:41.537 --> 00:00:46.081
+Our synthetic table simulates critical quality attributes across seven lots.
+
+00:00:46.740 --> 00:00:56.340
+The notebook programmatically verifies refrigerated cold-chain rules from Herceptin's label and summarises synthetic shelf life, DAR, and viability.
+
+00:00:56.573 --> 00:01:03.123
+Shelf horizons step down from thirty-six months for tablets to liquid nitrogen storage for living cells.
+
+00:01:03.770 --> 00:01:09.573
+A pill sits in pharmacy warehouses for years; an antibody needs continuous refrigeration.
+
+00:01:09.803 --> 00:01:17.526
+An autologous CAR-T therapy has no shelf inventory at all: one patient apheresis run builds one living lot.
+
+00:01:18.200 --> 00:01:22.595
+CMC release in Step 6 certifies clinical material quality.
+
+00:01:22.833 --> 00:01:29.233
+With toxicology and GMP supply complete, programmes enter first-in-human trials at Step 7.
+
+00:01:29.900 --> 00:01:36.535
+Run the Step 6 notebook and verify both the FDA cold-chain flag and the synthetic batch averages.
+
+00:01:36.767 --> 00:01:42.761
+Enter the synthetic ADC mean DAR and CAR-T release viability on Module 6.
+

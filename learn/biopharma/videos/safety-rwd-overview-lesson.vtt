@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.176
+Once a medicine reaches patients, safety and effectiveness monitoring moves from tidy clinical trials into messy observational databases and adverse-event feeds.
+
+00:00:10.400 --> 00:00:21.579
+This course walks through four real-world data labs: OHDSI Eunomia, MIMIC-IV in OMOP, NHANES national surveys, and FDA FAERS reporting odds ratios.
+
+00:00:21.800 --> 00:00:26.643
+Every module exposes a counting rule that routinely trips up analytics teams.
+
+00:00:27.300 --> 00:00:39.119
+We start on synthetic Eunomia OMOP tables and the one-hundred-patient MIMIC-IV EHR demo before moving to NHANES exam weights and live openFDA JSON records.
+
+00:00:39.367 --> 00:00:48.860
+Two facts are crucial: Eunomia is purely synthetic teaching data, and openFDA FAERS returns only the latest version of each safety report.
+
+00:00:49.530 --> 00:00:59.045
+You write SQL across drug-exposure and condition-occurrence tables, incorporate complex survey weights, and construct a two-by-two reporting odds ratio.
+
+00:00:59.263 --> 00:01:08.031
+Keep openFDA date fields straight: receivedate records when FDA first saw the report, whereas receiptdate tracks the latest follow-up.
+
+00:01:08.700 --> 00:01:18.449
+Understanding synthetic testbeds, survey design weights, and live FAERS deduplication explains why public safety queries diverge from frozen literature.
+
+00:01:18.667 --> 00:01:24.469
+Data engineers and safety analysts gain reusable SQL and statistical sanity checks.
+
+00:01:25.130 --> 00:01:31.914
+This course anchors Step 12 of the biopharma funnel: post-market safety monitoring and real-world evidence.
+
+00:01:32.163 --> 00:01:38.798
+Clean pharmacovigilance signals close the loop back to regulatory labels and next-generation target selection.
+
+00:01:39.460 --> 00:01:46.457
+Open Module 1 to query OMOP SQL counts, then audit the live FAERS reporting odds ratio capstone.
+

@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.619
+Modern pipelines build far more than small-molecule tablets: antibodies, cell therapies, viral vectors, and mRNA medicines.
+
+00:00:08.867 --> 00:00:19.896
+This course tours five open datasets spanning receptor structures, single-cell expression, AAV2 capsid packaging libraries, and OpenVaccine mRNA stability.
+
+00:00:20.133 --> 00:00:25.723
+Each modality introduces new assays and quality rules that break small-molecule pipelines.
+
+00:00:26.400 --> 00:00:38.688
+You inspect AlphaFold structure confidence, PDB crystal complexes, the MacParland human liver single-cell atlas, the FLIP AAV capsid split, and Stanford OpenVaccine designs.
+
+00:00:38.933 --> 00:00:48.341
+We keep every dataset boundary explicit: CAR-T infusion data sits as a catalogue reference while Module 3 checks run on the liver atlas.
+
+00:00:49.000 --> 00:00:59.539
+You trace domain confidence bands, cell-type gene markers, machine-designed versus viable viral capsids, and construct counts across RNA degradation libraries.
+
+00:00:59.767 --> 00:01:09.217
+One key correction matters for gene therapy evaluation: the FLIP AAV benchmark measures packaging viability, not downstream cell transduction.
+
+00:01:09.900 --> 00:01:18.199
+By mapping each therapeutic class to its exact measured endpoint, engineering and scientific teams prevent costly schema mismatches.
+
+00:01:18.433 --> 00:01:24.001
+For a direct head-to-head comparison on one target, pair this course with our twelve-step HER2 track.
+
+00:01:24.670 --> 00:01:33.865
+These datasets span target biology, structural design, and specialised CMC stability checkpoints across Steps 1, 2, 3, and 6.
+
+00:01:34.103 --> 00:01:39.223
+Knowing how antibodies, vectors, and RNA split prepares teams before scale-up.
+
+00:01:39.900 --> 00:01:46.961
+Start Module 1 to evaluate protein confidence scores, then work through the AAV2 and OpenVaccine notebooks.
+

@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.445
+Step seven asks what happens when a drug first enters people: how high does blood exposure climb, and how quickly does it clear?
+
+00:00:07.667 --> 00:00:22.877
+Individual patient PK tables for commercial HER2 drugs are confidential, so we anchor real FDA Section twelve point three labels and trial NCT04294628 onto clearly labelled synthetic curves.
+
+00:00:23.100 --> 00:00:30.055
+The contrast explains why dosing schedules span daily tablets, three-week infusions, and one-time cell therapies.
+
+00:00:30.730 --> 00:00:42.655
+Live openFDA data confirms Tykerb's oral absorption and effective half-life text, while Enhertu's label separates intact ADC exposure from cleaved free DXd.
+
+00:00:42.897 --> 00:00:49.041
+Our synthetic table samples concentrations over hours for small molecules and weeks for antibodies.
+
+00:00:49.700 --> 00:00:55.545
+Taking natural logs of the synthetic tail lets numpy fit terminal clearance rate slopes cleanly.
+
+00:00:55.767 --> 00:01:07.372
+Because IgG antibodies recycle via FcRn receptors, trastuzumab decays on a multi-week timescale compared with rapid hepatic metabolism for lapatinib.
+
+00:01:08.030 --> 00:01:19.102
+Phase one dose selection follows PK directly: daily oral pills, every-three-week infusions, and in-vivo proliferation measured by qPCR for CAR-T.
+
+00:01:19.760 --> 00:01:26.715
+This mirrors Step 7's non-compartmental workflow you saw in the clinical course, now spanning four modalities.
+
+00:01:26.960 --> 00:01:31.163
+Those exposure targets set the dose tested for efficacy in Step 8.
+
+00:01:31.830 --> 00:01:36.118
+Run the Step 7 notebook to compute the log-linear PK metrics yourself.
+
+00:01:36.363 --> 00:01:43.297
+Submit the synthetic small-molecule Tmax, small-molecule half-life, and antibody half-life on Module 7.
+
